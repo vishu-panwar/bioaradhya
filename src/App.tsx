@@ -18,7 +18,8 @@ const stressSleepImg = '/stress-and-sleep.png';
 const childrensCareImg = '/childrens-care.png';
 const asthamaxImg = '/asthamax-drops.png';
 const asthamaxMascotImg = '/asthamax-mascot.png';
-const immunityDropsImg = '/Bioaradhya Immunity Drops Packaging.png';
+const immunityDropsImg = '/Infection Drops Homeopathic Product Mockup.png';
+
 
 type IconName =
   | "search"
@@ -429,6 +430,112 @@ function productUrl(name: string) {
   return `#/product?item=${encodeURIComponent(name)}`;
 }
 
+// Add Instagram window type declaration at the top
+declare global {
+  interface Window {
+    instgrm?: {
+      Embeds: {
+        process: () => void;
+      };
+    };
+  }
+}
+
+function InstagramFeed() {
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    // Load Instagram embed script
+    const script = document.createElement('script');
+    script.src = '//www.instagram.com/embed.js';
+    script.async = true;
+    document.head.appendChild(script);
+
+    script.onload = () => {
+      // Process Instagram embeds
+      if (window.instgrm) {
+        window.instgrm.Embeds.process();
+      }
+      setTimeout(() => setLoading(false), 1500);
+    };
+
+    return () => {
+      const existingScript = document.querySelector('script[src="//www.instagram.com/embed.js"]');
+      if (existingScript) {
+        document.head.removeChild(existingScript);
+      }
+    };
+  }, []);
+
+  return (
+    <div className="instagram-feed-container">
+      {loading && (
+        <div className="social-grid">
+          {[1, 2, 3, 4, 5, 6].map((i) => (
+            <div key={i} className="instagram-post-skeleton">
+              <div className="skeleton-img" />
+            </div>
+          ))}
+        </div>
+      )}
+      
+      <div className="instagram-embeds-grid" style={{ display: loading ? 'none' : 'grid' }}>
+        {/* Instagram Profile Embed - Shows recent posts */}
+        <div className="instagram-profile-embed">
+          <blockquote 
+            className="instagram-media" 
+            data-instgrm-permalink="https://www.instagram.com/bioaradhya_homeopathy/"
+            data-instgrm-version="14"
+            style={{
+              background: '#FFF',
+              border: 0,
+              borderRadius: '3px',
+              boxShadow: '0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15)',
+              margin: '1px auto',
+              maxWidth: '100%',
+              minWidth: '326px',
+              padding: 0,
+              width: 'calc(100% - 2px)'
+            }}
+          >
+            <div style={{ padding: '16px' }}>
+              <a 
+                href="https://www.instagram.com/bioaradhya_homeopathy/" 
+                style={{
+                  background: '#FFFFFF',
+                  lineHeight: 0,
+                  padding: '0 0',
+                  textAlign: 'center',
+                  textDecoration: 'none',
+                  width: '100%'
+                }}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View this profile on Instagram
+              </a>
+            </div>
+          </blockquote>
+        </div>
+      </div>
+      
+      {!loading && (
+        <div className="instagram-cta">
+          <a 
+            href="https://www.instagram.com/bioaradhya_homeopathy/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="instagram-follow-btn"
+          >
+            <Icon name="instagram" size={20} />
+            <span>Follow @bioaradhya_homeopathy</span>
+          </a>
+        </div>
+      )}
+    </div>
+  );
+}
+
 function ProductCard({ product }: { product: typeof products[number] }) {
   return (
     <article className="product-card">
@@ -551,6 +658,70 @@ function HomePage() {
           </div>
         </section>
 
+        <section className="video-showcase-section">
+          <div className="container">
+            <SectionTitle 
+              eyebrow="See us in action" 
+              title="Wellness Stories & Insights" 
+            />
+            <div className="video-grid">
+              <div 
+                className="video-card"
+                onMouseEnter={(e) => {
+                  const video = e.currentTarget.querySelector('video') as HTMLVideoElement;
+                  if (video) video.play();
+                }}
+                onMouseLeave={(e) => {
+                  const video = e.currentTarget.querySelector('video') as HTMLVideoElement;
+                  if (video) {
+                    video.pause();
+                    video.currentTime = 0;
+                  }
+                }}
+              >
+                <div className="video-wrapper">
+                  <video 
+                    muted
+                    loop
+                    preload="metadata"
+                    poster="/image 1.png"
+                    className="showcase-video"
+                  >
+                    <source src="/video 1.mp4" type="video/mp4" />
+                  </video>
+                </div>
+              </div>
+              
+              <div 
+                className="video-card"
+                onMouseEnter={(e) => {
+                  const video = e.currentTarget.querySelector('video') as HTMLVideoElement;
+                  if (video) video.play();
+                }}
+                onMouseLeave={(e) => {
+                  const video = e.currentTarget.querySelector('video') as HTMLVideoElement;
+                  if (video) {
+                    video.pause();
+                    video.currentTime = 0;
+                  }
+                }}
+              >
+                <div className="video-wrapper">
+                  <video 
+                    muted
+                    loop
+                    preload="metadata"
+                    poster="/image 2.png"
+                    className="showcase-video"
+                  >
+                    <source src="/video 2.mp4" type="video/mp4" />
+                  </video>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section className="special-products-section">
           <div className="special-orb" />
           <div className="container">
@@ -596,10 +767,18 @@ function HomePage() {
 
         <section className="social-section">
           <div className="container">
-            <div className="social-head"><SectionTitle eyebrow="Join our community" title="Follow us on Instagram" /><span><Icon name="instagram" /> @bioaradhyahomeopathy</span></div>
-            <div className="social-grid">
-              {[photos.pharmacy, photos.doctorTwo, photos.bottles[0], photos.consult, photos.bottles[4]].map((image, index) => <div key={image}><img src={image} alt={`Bioaradhya wellness story ${index + 1}`} /><span><Icon name="instagram" /></span></div>)}
+            <div className="social-head">
+              <SectionTitle eyebrow="Join our community" title="Follow us on Instagram" />
+              <a 
+                href="https://www.instagram.com/bioaradhya_homeopathy/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="instagram-handle"
+              >
+                <Icon name="instagram" /> @bioaradhya_homeopathy
+              </a>
             </div>
+            <InstagramFeed />
           </div>
         </section>
       </main>

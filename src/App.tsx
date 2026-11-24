@@ -1,4 +1,4 @@
-﻿import { FormEvent, ReactNode, useEffect, useMemo, useState } from "react";
+import { FormEvent, ReactNode, useEffect, useMemo, useState } from "react";
 import emailjs from '@emailjs/browser';
 
 // Images from public folder - these paths work in both dev and production
@@ -79,21 +79,21 @@ const photos = {
 };
 
 // ============================================================
-// PRODUCT CATALOG — Add or edit products here
+// PRODUCT CATALOG � Add or edit products here
 // ============================================================
 // To add a new product:
 //   1. Copy one of the objects below
 //   2. Paste it at the end of the PRODUCT_CATALOG array (before the closing ])
-//   3. Fill in all fields — required fields are marked [REQUIRED]
+//   3. Fill in all fields � required fields are marked [REQUIRED]
 //   4. Add the product image to the /public folder and reference it as '/your-image.png'
-//   5. Save — the product will appear on the Home, Shop, and detail pages automatically
+//   5. Save � the product will appear on the Home, Shop, and detail pages automatically
 // ============================================================
 
 interface ProductData {
   // [REQUIRED] Shown on cards and detail pages
   name: string;
   use: string;           // Short tagline, e.g. "For respiratory problems"
-  price: string;         // e.g. "₹165"
+  price: string;         // e.g. "?165"
   oldPrice: string;      // Original price shown with strikethrough
   category: string;      // Must match one of the shopCategories for filtering to work
   tag: string;           // Badge on card, e.g. "Bestseller", "Save 15%"
@@ -111,7 +111,7 @@ interface ProductData {
 }
 
 const PRODUCT_CATALOG: ProductData[] = [
-  // ─── PRODUCT 1 ───────────────────────────────────────────
+  // --- PRODUCT 1 -------------------------------------------
   {
     name: "Asthamax Drops",
     use: "For respiratory problems",
@@ -142,7 +142,7 @@ const PRODUCT_CATALOG: ProductData[] = [
     ],
   },
 
-  // ─── PRODUCT 2 ───────────────────────────────────────────
+  // --- PRODUCT 2 -------------------------------------------
   {
     name: "Bio Combination No. 28",
     use: "Everyday vitality tablets",
@@ -172,7 +172,7 @@ const PRODUCT_CATALOG: ProductData[] = [
     ],
   },
 
-  // ─── PRODUCT 3 ───────────────────────────────────────────
+  // --- PRODUCT 3 -------------------------------------------
   {
     name: "Nux Vomica 30C",
     use: "Digestive wellness drops",
@@ -183,10 +183,10 @@ const PRODUCT_CATALOG: ProductData[] = [
     image: immunityDropsImg,
     gallery: [immunityDropsImg, photos.bottles[2]],
     composition: [
-      "Nux Vomica 30C (Poison nut — diluted)",
+      "Nux Vomica 30C (Poison nut � diluted)",
     ],
     presentation: "30ML drops",
-    dosage: "10–15 drops in water 3 times daily or as directed by the physician",
+    dosage: "10�15 drops in water 3 times daily or as directed by the physician",
     overview:
       "Nux Vomica 30C is one of homeopathy's most widely used constitutional remedies. It is classically indicated for digestive discomfort arising from irregular diet, sedentary habits, or excessive stimulants. Its gentle action makes it a valuable first-line support for a range of everyday digestive complaints.",
     benefits: [
@@ -198,7 +198,7 @@ const PRODUCT_CATALOG: ProductData[] = [
     ],
   },
 
-  // ─── PRODUCT 4 ───────────────────────────────────────────
+  // --- PRODUCT 4 -------------------------------------------
   {
     name: "Hair & Scalp Wellness",
     use: "Nourishing homeopathic blend",
@@ -228,7 +228,7 @@ const PRODUCT_CATALOG: ProductData[] = [
     ],
   },
 
-  // ─── PRODUCT 5 ───────────────────────────────────────────
+  // --- PRODUCT 5 -------------------------------------------
   {
     name: "Calendula Mother Tincture",
     use: "Skin soothing care",
@@ -254,7 +254,7 @@ const PRODUCT_CATALOG: ProductData[] = [
     ],
   },
 
-  // ─── PRODUCT 6 ───────────────────────────────────────────
+  // --- PRODUCT 6 -------------------------------------------
   {
     name: "SBL Liv-T Support",
     use: "Daily liver wellness",
@@ -284,7 +284,7 @@ const PRODUCT_CATALOG: ProductData[] = [
     ],
   },
 
-  // ─── PRODUCT 7 ───────────────────────────────────────────
+  // --- PRODUCT 7 -------------------------------------------
   {
     name: "Stress & Sleep Drops",
     use: "Calm nights, brighter days",
@@ -314,7 +314,7 @@ const PRODUCT_CATALOG: ProductData[] = [
     ],
   },
 
-  // ─── PRODUCT 8 ───────────────────────────────────────────
+  // --- PRODUCT 8 -------------------------------------------
   {
     name: "Immune Care Combo",
     use: "Seasonal wellness support",
@@ -354,18 +354,18 @@ const productCategories: Record<string, string> = Object.fromEntries(
 
 const categories = [
   ["Immunity", "leaf"],
-  ["Women’s Health", "heart"],
+  ["Women�s Health", "heart"],
   ["Skin & Hair", "star"],
   ["Digestion", "shield"],
   ["Stress & Sleep", "leaf"],
-  ["Children’s Care", "heart"],
+  ["Children�s Care", "heart"],
 ] as const;
 
 const faqs = [
   ["How do I choose the right homeopathic medicine?", "Our qualified doctors can help match a remedy to your symptoms, history, and wellness goals. Book a consultation before beginning any new care plan."],
   ["Are your products authentic and quality checked?", "Yes. Every product is sourced from verified manufacturers and checked for batch details, seals, and quality before dispatch."],
   ["Can I upload an existing prescription?", "Yes. Use the prescription option during consultation and our care team will guide you through the next steps."],
-  ["How soon will my order be delivered?", "Most orders are dispatched within 24 hours and delivered in 2–5 business days, depending on your location."],
+  ["How soon will my order be delivered?", "Most orders are dispatched within 24 hours and delivered in 2�5 business days, depending on your location."],
   ["Is homeopathy safe for children?", "Treatment for children should be selected with professional guidance. Our doctors offer dedicated paediatric consultations."],
 ];
 
@@ -406,9 +406,9 @@ function Footer() {
           <div><h3>Shop</h3><a href="#/shop">Best sellers</a><a href="#/concerns">Health concerns</a><a href="#/shop">Mother tinctures</a><a href="#/shop">Wellness combos</a></div>
           <div><h3>Care</h3><a href="#consult">Book consultation</a><a href="#/about">Our doctors</a><a href="#/about">Upload prescription</a><a href="#/about">Care support</a></div>
           <div><h3>Company</h3><a href="#/about">About us</a><a href="#/about#philosophy">Our philosophy</a><a href="#about">Journal</a><a href="#/contact">Contact</a></div>
-          <div><h3>Contact</h3><a href="tel:+919876543210">+91 98765 43210</a><a href="mailto:care@bioaradhya.in">care@bioaradhya.in</a><p>Mon–Sat, 9am–7pm</p></div>
+          <div><h3>Contact</h3><a href="tel:+919876543210">+91 98765 43210</a><a href="mailto:care@bioaradhya.in">care@bioaradhya.in</a><p>Mon�Sat, 9am�7pm</p></div>
         </div>
-        <div className="footer-bottom"><span>© 2026 Bioaradhya Private Limited. All rights reserved.</span><span>Privacy policy &nbsp; Terms of use &nbsp; Shipping policy</span></div>
+        <div className="footer-bottom"><span>� 2026 Bioaradhya Private Limited. All rights reserved.</span><span>Privacy policy &nbsp; Terms of use &nbsp; Shipping policy</span></div>
       </div>
     </footer>
   );
@@ -551,6 +551,20 @@ function ProductCard({ product }: { product: typeof products[number] }) {
 
 function HomePage() {
   const [query, setQuery] = useState("");
+  const [currentBanner, setCurrentBanner] = useState(0);
+
+  const bannerImages = [
+    '/holistic-homeopathy.png',
+    '/natural-homoeopathic-care.png'
+  ];
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentBanner((prev) => (prev + 1) % bannerImages.length);
+    }, 4000); // Change banner every 4 seconds
+
+    return () => clearInterval(interval);
+  }, []);
 
   const filteredProducts = useMemo(() => products.filter((p) => `${p.name} ${p.use}`.toLowerCase().includes(query.toLowerCase())), [query]);
 
@@ -559,6 +573,47 @@ function HomePage() {
       <Header showSearch={true} query={query} setQuery={setQuery} />
 
       <main id="top">
+        {/* Promotional Banner Slider */}
+        <section className="promo-banner-slider">
+          <div className="banner-container">
+            {bannerImages.map((image, index) => (
+              <div
+                key={index}
+                className={`banner-slide ${index === currentBanner ? 'active' : ''}`}
+                style={{ backgroundImage: `url(${image})` }}
+              />
+            ))}
+            
+            {/* Navigation Dots */}
+            <div className="banner-dots">
+              {bannerImages.map((_, index) => (
+                <button
+                  key={index}
+                  className={`banner-dot ${index === currentBanner ? 'active' : ''}`}
+                  onClick={() => setCurrentBanner(index)}
+                  aria-label={`Go to banner ${index + 1}`}
+                />
+              ))}
+            </div>
+
+            {/* Navigation Arrows */}
+            <button
+              className="banner-arrow banner-arrow-left"
+              onClick={() => setCurrentBanner((prev) => (prev - 1 + bannerImages.length) % bannerImages.length)}
+              aria-label="Previous banner"
+            >
+              �
+            </button>
+            <button
+              className="banner-arrow banner-arrow-right"
+              onClick={() => setCurrentBanner((prev) => (prev + 1) % bannerImages.length)}
+              aria-label="Next banner"
+            >
+              �
+            </button>
+          </div>
+        </section>
+
         <section className="hero">
           <div className="hero-glow glow-one" /><div className="hero-glow glow-two" />
           <div className="hero-inner container">
@@ -617,13 +672,44 @@ function HomePage() {
                 <strong>Children's Care</strong>
                 <small>Explore care <Icon name="arrow" size={12} /></small>
               </button>
+              {/* Duplicate for seamless loop */}
+              <button className="category-card">
+                <div className="category-image-wrapper"><img src={immunityImg} alt="Immunity" /></div>
+                <strong>Immunity</strong>
+                <small>Explore care <Icon name="arrow" size={12} /></small>
+              </button>
+              <button className="category-card">
+                <div className="category-image-wrapper"><img src={womensHealthImg} alt="Women's Health" /></div>
+                <strong>Women's Health</strong>
+                <small>Explore care <Icon name="arrow" size={12} /></small>
+              </button>
+              <button className="category-card">
+                <div className="category-image-wrapper"><img src={skinHairImg} alt="Skin & Hair" /></div>
+                <strong>Skin & Hair</strong>
+                <small>Explore care <Icon name="arrow" size={12} /></small>
+              </button>
+              <button className="category-card">
+                <div className="category-image-wrapper"><img src={digestionImg} alt="Digestion" /></div>
+                <strong>Digestion</strong>
+                <small>Explore care <Icon name="arrow" size={12} /></small>
+              </button>
+              <button className="category-card">
+                <div className="category-image-wrapper"><img src={stressSleepImg} alt="Stress & Sleep" /></div>
+                <strong>Stress & Sleep</strong>
+                <small>Explore care <Icon name="arrow" size={12} /></small>
+              </button>
+              <button className="category-card">
+                <div className="category-image-wrapper"><img src={childrensCareImg} alt="Children's Care" /></div>
+                <strong>Children's Care</strong>
+                <small>Explore care <Icon name="arrow" size={12} /></small>
+              </button>
             </div>
           </div>
         </section>
 
         <section className="section soft-section" id="shop">
           <div className="container">
-            <SectionTitle eyebrow="Loved by our community" title={query ? `Results for “${query}”` : "Top Selling Products"} action="View all products" />
+            <SectionTitle eyebrow="Loved by our community" title={query ? `Results for �${query}�` : "Top Selling Products"} action="View all products" />
             {filteredProducts.length ? (
               <div className="product-grid">{filteredProducts.slice(0, 4).map((product) => <ProductCard key={product.name} product={product} />)}</div>
             ) : <div className="empty-state">No remedies found. Try another search.</div>}
@@ -632,7 +718,7 @@ function HomePage() {
 
         <section className="promo-section container">
           <article className="promo-card promo-women">
-            <div><span className="eyebrow">Women’s wellness</span><h2>Care that grows with you.</h2><p>Personalised support for every stage of womanhood.</p><Button tone="primary">Explore women’s care <Icon name="arrow" /></Button></div>
+            <div><span className="eyebrow">Women�s wellness</span><h2>Care that grows with you.</h2><p>Personalised support for every stage of womanhood.</p><Button tone="primary">Explore women�s care <Icon name="arrow" /></Button></div>
             <img src="/motherhood-mascot.png" alt="Woman enjoying a calm wellness moment" />
           </article>
           <article className="promo-card promo-stress">
@@ -665,56 +751,28 @@ function HomePage() {
               title="Wellness Stories & Insights" 
             />
             <div className="video-grid">
-              <div 
-                className="video-card"
-                onMouseEnter={(e) => {
-                  const video = e.currentTarget.querySelector('video') as HTMLVideoElement;
-                  if (video) video.play();
-                }}
-                onMouseLeave={(e) => {
-                  const video = e.currentTarget.querySelector('video') as HTMLVideoElement;
-                  if (video) {
-                    video.pause();
-                    video.currentTime = 0;
-                  }
-                }}
-              >
+              <div className="video-card">
                 <div className="video-wrapper">
                   <video 
-                    muted
-                    loop
+                    controls
                     preload="metadata"
-                    poster="/image 1.png"
                     className="showcase-video"
                   >
                     <source src="/video 1.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
                   </video>
                 </div>
               </div>
               
-              <div 
-                className="video-card"
-                onMouseEnter={(e) => {
-                  const video = e.currentTarget.querySelector('video') as HTMLVideoElement;
-                  if (video) video.play();
-                }}
-                onMouseLeave={(e) => {
-                  const video = e.currentTarget.querySelector('video') as HTMLVideoElement;
-                  if (video) {
-                    video.pause();
-                    video.currentTime = 0;
-                  }
-                }}
-              >
+              <div className="video-card">
                 <div className="video-wrapper">
                   <video 
-                    muted
-                    loop
+                    controls
                     preload="metadata"
-                    poster="/image 2.png"
                     className="showcase-video"
                   >
                     <source src="/video 2.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
                   </video>
                 </div>
               </div>
@@ -739,12 +797,12 @@ function HomePage() {
             <SectionTitle eyebrow="Real stories, real care" title="What our customers say" action="Read all stories" />
             <div className="testimonial-grid">
               <article className="quote-card quote-featured">
-                <div className="quote-stars">★★★★★</div>
-                <blockquote>“I finally found care that listens. My doctor explained everything patiently, and my sleep has improved so much in just a few weeks.”</blockquote>
-                <div className="reviewer"><span>NS</span><div><strong>Neha Sharma</strong><small>Verified customer • Mumbai</small></div></div>
+                <div className="quote-stars">?????</div>
+                <blockquote>�I finally found care that listens. My doctor explained everything patiently, and my sleep has improved so much in just a few weeks.�</blockquote>
+                <div className="reviewer"><span>NS</span><div><strong>Neha Sharma</strong><small>Verified customer � Mumbai</small></div></div>
               </article>
               <article className="story-image"><img src={photos.consult} alt="Pharmacist helping a customer" /><span>Care you can trust, every step of the way.</span></article>
-              <article className="metric-card"><strong>96%</strong><span>would recommend Bioaradhya to family and friends</span><div className="mini-rating">4.9 <span>★★★★★</span></div></article>
+              <article className="metric-card"><strong>96%</strong><span>would recommend Bioaradhya to family and friends</span><div className="mini-rating">4.9 <span>?????</span></div></article>
             </div>
           </div>
         </section>
@@ -790,9 +848,9 @@ function HomePage() {
             <div><h3>Shop</h3><a href="#/shop">Best sellers</a><a href="#/concerns">Health concerns</a><a href="#/shop">Mother tinctures</a><a href="#/shop">Wellness combos</a></div>
             <div><h3>Care</h3><a href="#consult">Book consultation</a><a href="#about">Our doctors</a><a href="#about">Upload prescription</a><a href="#about">Care support</a></div>
             <div><h3>Company</h3><a href="#/about">About us</a><a href="/about#philosophy">Our philosophy</a><a href="#about">Journal</a><a href="#/contact">Contact</a></div>
-            <div><h3>Contact</h3><a href="tel:+919876543210">+91 98765 43210</a><a href="mailto:care@bioaradhya.in">care@bioaradhya.in</a><p>Mon–Sat, 9am–7pm</p></div>
+            <div><h3>Contact</h3><a href="tel:+919876543210">+91 98765 43210</a><a href="mailto:care@bioaradhya.in">care@bioaradhya.in</a><p>Mon�Sat, 9am�7pm</p></div>
           </div>
-          <div className="footer-bottom"><span>© 2026 Bioaradhya Private Limited. All rights reserved.</span><span>Privacy policy &nbsp; Terms of use &nbsp; Shipping policy</span></div>
+          <div className="footer-bottom"><span>� 2026 Bioaradhya Private Limited. All rights reserved.</span><span>Privacy policy &nbsp; Terms of use &nbsp; Shipping policy</span></div>
         </div>
       </footer>
     </div>
@@ -886,7 +944,7 @@ function ContactPage() {
           <div className="container contact-hero-inner">
             <div>
               <span className="hero-kicker"><Icon name="leaf" size={15} /> Thoughtful care begins with a conversation</span>
-              <h1>We’re here to help you feel <em>heard.</em></h1>
+              <h1>We�re here to help you feel <em>heard.</em></h1>
               <p>Have a question about a remedy, an order, or your care journey? Our friendly wellness team is ready to guide you.</p>
             </div>
             <div className="contact-hero-image">
@@ -903,7 +961,7 @@ function ContactPage() {
             <div className="contact-methods">
               <a className="contact-method" href="tel:+918630375856">
                 <span className="method-icon"><Icon name="phone" /></span>
-                <span><small>CALL OUR CARE TEAM</small><strong>+91 86303 75856</strong><em>Mon–Sat, 9am–7pm</em></span>
+                <span><small>CALL OUR CARE TEAM</small><strong>+91 86303 75856</strong><em>Mon�Sat, 9am�7pm</em></span>
                 <Icon name="arrow" />
               </a>
               <a className="contact-method" href="mailto:contact@bioaradhya.com">
@@ -912,7 +970,7 @@ function ContactPage() {
                 <Icon name="arrow" />
               </a>
               <a className="contact-method" href="https://wa.me/918630375856" target="_blank" rel="noreferrer">
-                <span className="method-icon method-chat">••</span>
+                <span className="method-icon method-chat">��</span>
                 <span><small>CHAT ON WHATSAPP</small><strong>Start a conversation</strong><em>Quick help for orders and products</em></span>
                 <Icon name="arrow" />
               </a>
@@ -1034,7 +1092,7 @@ function ContactPage() {
                 <span className="map-pin" />
                 <div><strong>Bioaradhya Private Limited</strong><p>B.P/ 78, Brahmpuri Colony, 100, Futa Rd,<br />Saharanpur, Uttar Pradesh 247001</p><a href="https://maps.app.goo.gl/ca7ER4gT22UTPwUYA" target="_blank" rel="noreferrer">Get directions <Icon name="arrow" size={15} /></a></div>
               </div>
-              <div className="visit-hours"><span><small>WEEKDAYS</small><strong>9:00am – 7:00pm</strong></span><span><small>SATURDAY</small><strong>10:00am – 5:00pm</strong></span><span><small>SUNDAY</small><strong>Closed</strong></span></div>
+              <div className="visit-hours"><span><small>WEEKDAYS</small><strong>9:00am � 7:00pm</strong></span><span><small>SATURDAY</small><strong>10:00am � 5:00pm</strong></span><span><small>SUNDAY</small><strong>Closed</strong></span></div>
             </div>
             <div className="visit-map">
               <iframe
@@ -1063,7 +1121,7 @@ function ContactPage() {
           <div className="faq-list">
             {faqs.map(([question, answer], index) => (
               <article className={`faq-item ${openFaq === index ? "active" : ""}`} key={question}>
-                <button onClick={() => setOpenFaq(openFaq === index ? -1 : index)}><span>{String(index + 1).padStart(2, "0")}</span>{question}<b>{openFaq === index ? "−" : "+"}</b></button>
+                <button onClick={() => setOpenFaq(openFaq === index ? -1 : index)}><span>{String(index + 1).padStart(2, "0")}</span>{question}<b>{openFaq === index ? "-" : "+"}</b></button>
                 {openFaq === index && <p>{answer}</p>}
               </article>
             ))}
@@ -1109,8 +1167,8 @@ function AboutPage() {
             <span className="eyebrow">How it began</span>
             <h2>Born from a desire to make healing feel more human.</h2>
             <p className="story-lead">Too often, people are treated as symptoms rather than individuals. Bioaradhya began as a response to that experience.</p>
-            <p>We set out to create a homeopathy platform where every person feels listened to, every recommendation is thoughtful, and every remedy comes with the confidence of genuine sourcing. From a family’s first question to long-term wellness support, we aim to make each interaction warm, clear, and reassuring.</p>
-            <p>Today, Bioaradhya brings authentic homeopathic products and qualified practitioners together in one trusted destination—making holistic care easier to understand and access.</p>
+            <p>We set out to create a homeopathy platform where every person feels listened to, every recommendation is thoughtful, and every remedy comes with the confidence of genuine sourcing. From a family�s first question to long-term wellness support, we aim to make each interaction warm, clear, and reassuring.</p>
+            <p>Today, Bioaradhya brings authentic homeopathic products and qualified practitioners together in one trusted destination�making holistic care easier to understand and access.</p>
             <div className="signature-line"><span>Built with purpose by</span><strong>Team Bioaradhya</strong></div>
           </div>
         </section>
@@ -1161,8 +1219,8 @@ function AboutPage() {
               <div className="leader-info">
                 <span>FOUNDER & DIRECTOR</span>
                 <h3>Mr. Utsav Saini</h3>
-                <p>Utsav founded Bioaradhya with a clear vision: to make trusted homeopathic care accessible, transparent, and genuinely centred around people. He leads the company’s strategy, brand, and commitment to an exceptional care experience.</p>
-                <blockquote>“Wellness begins when people feel heard, informed, and cared for.”</blockquote>
+                <p>Utsav founded Bioaradhya with a clear vision: to make trusted homeopathic care accessible, transparent, and genuinely centred around people. He leads the company�s strategy, brand, and commitment to an exceptional care experience.</p>
+                <blockquote>�Wellness begins when people feel heard, informed, and cared for.�</blockquote>
               </div>
             </article>
             <article className="leader-card">
@@ -1174,8 +1232,8 @@ function AboutPage() {
               <div className="leader-info">
                 <span>DIRECTOR</span>
                 <h3>Mr. Magan Pal Saini</h3>
-                <p>Magan Pal brings considered leadership and operational discipline to Bioaradhya. He guides the company’s standards, partnerships, and long-term growth while ensuring every decision remains aligned with its founding values.</p>
-                <blockquote>“Trust is earned through consistency, integrity, and care in every detail.”</blockquote>
+                <p>Magan Pal brings considered leadership and operational discipline to Bioaradhya. He guides the company�s standards, partnerships, and long-term growth while ensuring every decision remains aligned with its founding values.</p>
+                <blockquote>�Trust is earned through consistency, integrity, and care in every detail.�</blockquote>
               </div>
             </article>
           </div>
@@ -1223,9 +1281,9 @@ const healthConcerns = [
   { name: "Acidity & digestion", category: "Digestion", copy: "Holistic guidance for acidity, heaviness, bloating, irregular digestion, and food-related discomfort.", tags: ["Acidity", "Bloating", "Indigestion"], icon: "leaf" as IconName, tone: "lime" },
   { name: "Hair fall & scalp", category: "Skin & Hair", copy: "Root-cause focused care for hair fall, weak hair, dandruff, and changing scalp health.", tags: ["Hair fall", "Dandruff", "Scalp care"], icon: "leaf" as IconName, tone: "green" },
   { name: "Acne & skin health", category: "Skin & Hair", copy: "Individualised support for breakouts, sensitivity, recurring blemishes, and clearer skin health.", tags: ["Breakouts", "Sensitivity", "Skin balance"], icon: "star" as IconName, tone: "rose" },
-  { name: "Menstrual wellness", category: "Women’s Health", copy: "Compassionate care for cycle discomfort, irregularity, mood changes, and hormonal wellbeing.", tags: ["Cycle care", "Cramps", "Hormonal health"], icon: "heart" as IconName, tone: "rose" },
-  { name: "PCOS support", category: "Women’s Health", copy: "A whole-person approach to concerns associated with PCOS, guided by qualified practitioners.", tags: ["Cycle health", "Skin", "Lifestyle"], icon: "heart" as IconName, tone: "peach" },
-  { name: "Children’s immunity", category: "Children’s Care", copy: "Gentle doctor-guided care designed around your child’s age, constitution, and recurring concerns.", tags: ["Seasonal care", "Appetite", "Growth"], icon: "shield" as IconName, tone: "blue" },
+  { name: "Menstrual wellness", category: "Women�s Health", copy: "Compassionate care for cycle discomfort, irregularity, mood changes, and hormonal wellbeing.", tags: ["Cycle care", "Cramps", "Hormonal health"], icon: "heart" as IconName, tone: "rose" },
+  { name: "PCOS support", category: "Women�s Health", copy: "A whole-person approach to concerns associated with PCOS, guided by qualified practitioners.", tags: ["Cycle health", "Skin", "Lifestyle"], icon: "heart" as IconName, tone: "peach" },
+  { name: "Children�s immunity", category: "Children�s Care", copy: "Gentle doctor-guided care designed around your child�s age, constitution, and recurring concerns.", tags: ["Seasonal care", "Appetite", "Growth"], icon: "shield" as IconName, tone: "blue" },
   { name: "Joint & muscle care", category: "Pain & Mobility", copy: "Support for stiffness, everyday aches, muscle recovery, and comfortable movement.", tags: ["Stiffness", "Recovery", "Mobility"], icon: "user" as IconName, tone: "sage" },
   { name: "Everyday vitality", category: "General Wellness", copy: "Build a sustainable wellness routine for energy, resilience, recovery, and overall balance.", tags: ["Energy", "Balance", "Routine"], icon: "leaf" as IconName, tone: "lime" },
 ];
@@ -1233,7 +1291,7 @@ const healthConcerns = [
 function ConcernsPage() {
   const [activeCategory, setActiveCategory] = useState("All concerns");
   const [concernQuery, setConcernQuery] = useState("");
-  const concernCategories = ["All concerns", "Immunity", "Mind & Sleep", "Digestion", "Skin & Hair", "Women’s Health", "Children’s Care", "Pain & Mobility"];
+  const concernCategories = ["All concerns", "Immunity", "Mind & Sleep", "Digestion", "Skin & Hair", "Women�s Health", "Children�s Care", "Pain & Mobility"];
   const visibleConcerns = healthConcerns.filter((concern) =>
     (activeCategory === "All concerns" || concern.category === activeCategory) &&
     `${concern.name} ${concern.category} ${concern.tags.join(" ")}`.toLowerCase().includes(concernQuery.toLowerCase())
@@ -1249,8 +1307,8 @@ function ConcernsPage() {
           <div className="container concerns-hero-grid">
             <div className="concerns-hero-copy">
               <span className="hero-kicker"><Icon name="heart" size={15} /> Care that begins with understanding</span>
-              <h1>Find support for what you’re <em>feeling.</em></h1>
-              <p>Explore common health concerns and discover gentle, personalised homeopathic care designed around you—not just your symptoms.</p>
+              <h1>Find support for what you�re <em>feeling.</em></h1>
+              <p>Explore common health concerns and discover gentle, personalised homeopathic care designed around you�not just your symptoms.</p>
               <div className="concerns-search"><Icon name="search" size={20} /><input value={concernQuery} onChange={(event) => setConcernQuery(event.target.value)} placeholder="Search a symptom or concern..." />{concernQuery && <button onClick={() => setConcernQuery("")}><Icon name="close" size={15} /></button>}</div>
               <div className="popular-searches"><span>Popular:</span>{["Hair fall", "Sleep", "Acidity", "Immunity"].map((item) => <button key={item} onClick={() => setConcernQuery(item)}>{item}</button>)}</div>
             </div>
@@ -1265,14 +1323,14 @@ function ConcernsPage() {
           <div className="directory-meta"><span>{visibleConcerns.length} concerns shown</span>{(activeCategory !== "All concerns" || concernQuery) && <button onClick={() => { setActiveCategory("All concerns"); setConcernQuery(""); }}>Clear filters <Icon name="close" size={12} /></button>}</div>
           {visibleConcerns.length ? <div className="concerns-grid">{visibleConcerns.map((concern, index) => <article className={`concern-card tone-${concern.tone}`} key={concern.name}>
             <div className="concern-card-top"><span><Icon name={concern.icon} size={23} /></span><small>{String(index + 1).padStart(2, "0")}</small></div><em>{concern.category}</em><h3>{concern.name}</h3><p>{concern.copy}</p><div className="concern-tags">{concern.tags.map((tag) => <span key={tag}>{tag}</span>)}</div><a href="#/shop">Explore care options <Icon name="arrow" size={16} /></a>
-          </article>)}</div> : <div className="concerns-empty"><Icon name="search" size={28} /><h3>We couldn’t find that concern.</h3><p>Try another term or speak with our care team for personal guidance.</p><Button onClick={() => { setConcernQuery(""); setActiveCategory("All concerns"); }}>View all concerns</Button></div>}
+          </article>)}</div> : <div className="concerns-empty"><Icon name="search" size={28} /><h3>We couldn�t find that concern.</h3><p>Try another term or speak with our care team for personal guidance.</p><Button onClick={() => { setConcernQuery(""); setActiveCategory("All concerns"); }}>View all concerns</Button></div>}
         </section>
 
         <section className="care-pathway"><div className="container">
-          <div className="pathway-heading"><span className="eyebrow">Your care, made simple</span><h2>From concern to clarity.</h2><p>No confusion and no rushed decisions—just a thoughtful path designed around you.</p></div>
+          <div className="pathway-heading"><span className="eyebrow">Your care, made simple</span><h2>From concern to clarity.</h2><p>No confusion and no rushed decisions�just a thoughtful path designed around you.</p></div>
           <div className="pathway-grid">
             {[
-              ["search", "Tell us what’s going on", "Choose your concern or share your symptoms with our care team."],
+              ["search", "Tell us what�s going on", "Choose your concern or share your symptoms with our care team."],
               ["user", "Speak with a doctor", "Your practitioner listens to your history, patterns, and wellness goals."],
               ["leaf", "Receive your care plan", "Get individualised guidance and carefully selected remedies."],
               ["heart", "Feel supported", "Track progress with thoughtful follow-ups and continued guidance."],
@@ -1281,12 +1339,12 @@ function ConcernsPage() {
         </div></section>
 
         <section className="concern-feature container">
-          <div className="feature-image"><img src={photos.consult} alt="A thoughtful homeopathy consultation" /><div><span>★★★★★</span><strong>Trusted by 10,000+ families</strong></div></div>
-          <div className="feature-copy"><span className="eyebrow">Why personalised care matters</span><h2>The same concern can feel different for everyone.</h2><p className="feature-lead">Two people may describe the same symptom, but experience it for entirely different reasons. That’s why context matters.</p><p>Homeopathic consultations consider your health history, routines, triggers, sleep, stress, and individual patterns—allowing care to reflect your whole experience.</p><ul><li><Icon name="check" /> Time to explain your complete experience</li><li><Icon name="check" /> Guidance from qualified practitioners</li><li><Icon name="check" /> Care plans that evolve with your progress</li></ul><a className="btn btn-primary" href="/#consult">Book a consultation <Icon name="arrow" /></a></div>
+          <div className="feature-image"><img src={photos.consult} alt="A thoughtful homeopathy consultation" /><div><span>?????</span><strong>Trusted by 10,000+ families</strong></div></div>
+          <div className="feature-copy"><span className="eyebrow">Why personalised care matters</span><h2>The same concern can feel different for everyone.</h2><p className="feature-lead">Two people may describe the same symptom, but experience it for entirely different reasons. That�s why context matters.</p><p>Homeopathic consultations consider your health history, routines, triggers, sleep, stress, and individual patterns�allowing care to reflect your whole experience.</p><ul><li><Icon name="check" /> Time to explain your complete experience</li><li><Icon name="check" /> Guidance from qualified practitioners</li><li><Icon name="check" /> Care plans that evolve with your progress</li></ul><a className="btn btn-primary" href="/#consult">Book a consultation <Icon name="arrow" /></a></div>
         </section>
 
         <section className="safe-care"><div className="container safe-care-grid"><div><span className="safe-shield"><Icon name="shield" size={36} /></span><span className="eyebrow">Responsible wellness</span><h2>Your safety always comes first.</h2></div><div><p>Homeopathy can complement a thoughtful wellness routine, but it is not a replacement for urgent or essential medical care. We encourage informed choices and professional guidance.</p><div className="safety-points"><span><Icon name="check" /> Never discontinue prescribed medication without medical advice.</span><span><Icon name="check" /> Seek emergency care for severe or rapidly worsening symptoms.</span><span><Icon name="check" /> Children, pregnancy, and chronic conditions require doctor guidance.</span></div></div></div></section>
-        <section className="concern-cta"><div className="container"><div><span className="eyebrow">Not sure where to begin?</span><h2>Let’s understand it together.</h2><p>Our care team can help you find the right next step—without pressure or guesswork.</p></div><div><a className="btn btn-lime" href="/#consult">Talk to a doctor <Icon name="arrow" /></a><a className="btn btn-outline" href="#/contact">Message our care team</a></div></div></section>
+        <section className="concern-cta"><div className="container"><div><span className="eyebrow">Not sure where to begin?</span><h2>Let�s understand it together.</h2><p>Our care team can help you find the right next step�without pressure or guesswork.</p></div><div><a className="btn btn-lime" href="/#consult">Talk to a doctor <Icon name="arrow" /></a><a className="btn btn-outline" href="#/contact">Message our care team</a></div></div></section>
       </main>
 
       <Footer />
@@ -1323,25 +1381,22 @@ function ProductDetailsPage() {
             <div className="product-main-image"><span className="product-detail-tag">{product.tag}</span><img src={activeImage} alt={product.name} /><button className="gallery-zoom" aria-label="View larger image"><Icon name="search" size={17} /></button></div>
           </div>
           <div className="product-summary">
-            <span className="product-brand-label">BIOARADHYA CURATED WELLNESS</span>
-            <div className="detail-rating"><span>★★★★★</span><strong>4.8</strong><a href="#reviews">128 verified reviews</a></div>
             <h1>{product.name}</h1>
             <p className="product-subtitle">{product.use}</p>
             <div className="detail-price"><strong>{product.price}</strong><del>{product.oldPrice}</del><span>Inclusive of all taxes</span></div>
             <div className="detail-divider" />
             <div className="product-highlights">
-              <div><span><Icon name="leaf" /></span><strong>Gentle formulation</strong><small>Thoughtfully selected for everyday wellness</small></div>
-              <div><span><Icon name="shield" /></span><strong>Quality assured</strong><small>Verified source and batch checked</small></div>
-              <div><span><Icon name="user" /></span><strong>Expert guidance</strong><small>Doctor support whenever you need it</small></div>
+              <div><span><Icon name="leaf" /></span><div><strong>Gentle formulation</strong><small>Thoughtfully selected for everyday wellness</small></div></div>
+              <div><span><Icon name="shield" /></span><div><strong>Quality assured</strong><small>Verified source and batch checked</small></div></div>
+              <div><span><Icon name="user" /></span><div><strong>Expert guidance</strong><small>Doctor support whenever you need it</small></div></div>
             </div>
             <div className="product-options">
               <span>Available size</span><div><button className="active">{product.presentation}</button></div>
             </div>
             <div className="product-guidance-box">
               <div><Icon name="user" size={22} /><span><strong>Not sure if this is right for you?</strong><small>Speak with a qualified practitioner for personal guidance.</small></span></div>
-              <a className="btn btn-primary" href="/#consult">Consult a doctor <Icon name="arrow" size={16} /></a>
+              <a className="btn btn-primary" href="#/contact">Book consultation <Icon name="arrow" size={16} /></a>
             </div>
-            <div className="detail-service-row"><span><Icon name="truck" /><strong>Fast delivery</strong><small>2–5 working days</small></span><span><Icon name="shield" /><strong>Authentic product</strong><small>Quality guaranteed</small></span><span><Icon name="phone" /><strong>Care support</strong><small>Mon–Sat</small></span></div>
           </div>
         </section>
 
@@ -1352,22 +1407,17 @@ function ProductDetailsPage() {
               {activeTab === "Overview" && <><div><span className="eyebrow">Product overview</span><h2>Everyday wellness, thoughtfully supported.</h2><p>{product.overview}</p><p>Homeopathy is highly individualised. For meaningful guidance, a practitioner considers not only the primary concern but also personal patterns, triggers, routines, and overall wellbeing.</p></div><div className="info-stat-grid"><span><strong>{product.presentation}</strong><small>Net quantity</small></span><span><strong>GMP</strong><small>Quality standard</small></span><span><strong>36 mo</strong><small>Shelf life</small></span><span><strong>India</strong><small>Country of origin</small></span></div></>}
               {activeTab === "Benefits" && <><div><span className="eyebrow">Potential benefits</span><h2>Designed to complement whole-person care.</h2><p>When selected appropriately by a qualified professional, this remedy may support the following areas as part of an individualised care plan.</p></div><div className="benefit-list">{product.benefits.map((benefit) => <span key={benefit}><Icon name="check" /> {benefit}</span>)}</div></>}
               {activeTab === "How to use" && <><div><span className="eyebrow">Usage guidance</span><h2>Use with clarity and professional advice.</h2><p>Recommended dosage: {product.dosage}</p></div><div className="usage-steps"><span><b>01</b><strong>Consult</strong><small>Share your complete health history.</small></span><span><b>02</b><strong>Follow</strong><small>Use only the advised dose and frequency.</small></span><span><b>03</b><strong>Observe</strong><small>Keep track of changes and responses.</small></span><span><b>04</b><strong>Review</strong><small>Follow up before changing your plan.</small></span></div></>}
-              {activeTab === "Ingredients & safety" && <><div><span className="eyebrow">What’s inside</span><h2>Clear information. Responsible use.</h2><p><strong>Composition (Each 5ml Contains):</strong><br /><ul style={{ listStyle: "disc", paddingLeft: "20px", marginTop: "12px" }}>{product.composition.map((ingredient) => <li key={ingredient} style={{ marginBottom: "8px" }}>{ingredient}</li>)}</ul></p></div><div className="safety-detail"><strong>Important safety information</strong><ul><li>Read the label carefully before use.</li><li>Keep away from direct sunlight and strong odours.</li><li>Keep out of reach of children.</li><li>Consult a doctor during pregnancy, breastfeeding, or for chronic conditions.</li></ul></div></>}
+              {activeTab === "Ingredients & safety" && <><div><span className="eyebrow">What�s inside</span><h2>Clear information. Responsible use.</h2><p><strong>Composition (Each 5ml Contains):</strong><br /><ul style={{ listStyle: "disc", paddingLeft: "20px", marginTop: "12px" }}>{product.composition.map((ingredient) => <li key={ingredient} style={{ marginBottom: "8px" }}>{ingredient}</li>)}</ul></p></div><div className="safety-detail"><strong>Important safety information</strong><ul><li>Read the label carefully before use.</li><li>Keep away from direct sunlight and strong odours.</li><li>Keep out of reach of children.</li><li>Consult a doctor during pregnancy, breastfeeding, or for chronic conditions.</li></ul></div></>}
             </div>
           </div>
         </section>
 
         <section className="product-story container">
-          <div className="product-story-image"><img src={photos.bottles[(productIndex + 1) % photos.bottles.length]} alt="Carefully sourced homeopathic preparation" /><span><Icon name="leaf" /> Carefully sourced</span></div>
+          <div className="product-story-image"><img src="/reaches your home.png" alt="Quality products that reach your home" /></div>
           <div><span className="eyebrow">The Bioaradhya standard</span><h2>What reaches your home should earn your trust.</h2><p>We work with verified manufacturers and carefully assess product seals, labels, batch details, and storage standards before a product becomes part of our collection.</p><div className="standard-points"><span><b>01</b><strong>Verified sourcing</strong><small>From recognised manufacturers and distributors.</small></span><span><b>02</b><strong>Batch checked</strong><small>Packaging, seals, and details reviewed before dispatch.</small></span><span><b>03</b><strong>Careful handling</strong><small>Stored and packed with product integrity in mind.</small></span></div></div>
         </section>
 
-        <section className="product-reviews" id="reviews"><div className="container">
-          <div className="reviews-heading"><div><span className="eyebrow">Verified experiences</span><h2>What customers are saying.</h2></div><div className="review-score"><strong>4.8</strong><span>★★★★★<small>Based on 128 reviews</small></span></div></div>
-          <div className="review-grid"><article><span>★★★★★</span><p>“The packaging was excellent and the care team patiently explained how to speak with a doctor before starting.”</p><div><b>AS</b><strong>Ananya S.<small>Verified customer</small></strong></div></article><article><span>★★★★★</span><p>“Authentic product, quick delivery, and a much more thoughtful experience than a typical online pharmacy.”</p><div><b>RK</b><strong>Rahul K.<small>Verified customer</small></strong></div></article><article><span>★★★★★</span><p>“I appreciated the clear information and follow-up support. Everything felt calm, professional, and reliable.”</p><div><b>NM</b><strong>Neha M.<small>Verified customer</small></strong></div></article></div>
-        </div></section>
-
-        <section className="product-faq container"><div><span className="eyebrow">Product questions</span><h2>Good to know.</h2><p>Clear answers for safer, more confident wellness choices.</p><a href="#/contact">Still need help? Contact us <Icon name="arrow" size={15} /></a></div><div className="faq-list">{productFaqs.map(([question, answer], index) => <article className="faq-item" key={question}><button onClick={() => setOpenProductFaq(openProductFaq === index ? -1 : index)}><span>{String(index + 1).padStart(2, "0")}</span>{question}<b>{openProductFaq === index ? "−" : "+"}</b></button>{openProductFaq === index && <p>{answer}</p>}</article>)}</div></section>
+        <section className="product-faq container"><div><span className="eyebrow">Product questions</span><h2>Good to know.</h2><p>Clear answers for safer, more confident wellness choices.</p><a href="#/contact">Still need help? Contact us <Icon name="arrow" size={15} /></a></div><div className="faq-list">{productFaqs.map(([question, answer], index) => <article className="faq-item" key={question}><button onClick={() => setOpenProductFaq(openProductFaq === index ? -1 : index)}><span>{String(index + 1).padStart(2, "0")}</span>{question}<b>{openProductFaq === index ? "-" : "+"}</b></button>{openProductFaq === index && <p>{answer}</p>}</article>)}</div></section>
 
         <section className="related-products"><div className="container"><SectionTitle eyebrow="Continue exploring" title="You may also like" action="View all products" /><div className="product-grid">{relatedProducts.map((item) => <ProductCard key={item.name} product={item} />)}</div></div></section>
       </main>
@@ -1391,7 +1441,7 @@ function ShopPage() {
     return [...filtered].sort((a, b) => {
       if (sortBy === "Price: Low to high") return Number(a.price.replace(/\D/g, "")) - Number(b.price.replace(/\D/g, ""));
       if (sortBy === "Price: High to low") return Number(b.price.replace(/\D/g, "")) - Number(a.price.replace(/\D/g, ""));
-      if (sortBy === "Name: A–Z") return a.name.localeCompare(b.name);
+      if (sortBy === "Name: A�Z") return a.name.localeCompare(b.name);
       return products.indexOf(a) - products.indexOf(b);
     });
   }, [activeShopCategory, shopQuery, sortBy]);
@@ -1415,12 +1465,12 @@ function ShopPage() {
           <div className="shop-heading"><div><span className="eyebrow">Explore our collection</span><h2>All Products</h2></div><p>Every product in our collection is selected for quality, authenticity, and its place in a considered wellness journey.</p></div>
           <div className="shop-mobile-search"><Icon name="search" /><input value={shopQuery} onChange={(event) => setShopQuery(event.target.value)} placeholder="Search all products..." /></div>
           <div className="shop-category-tabs">{shopCategories.map((category) => <button className={activeShopCategory === category ? "active" : ""} onClick={() => setActiveShopCategory(category)} key={category}>{category}</button>)}</div>
-          <div className="catalogue-toolbar"><span><strong>{displayedProducts.length}</strong> products found</span><div><label htmlFor="sort-products">Sort by</label><select id="sort-products" value={sortBy} onChange={(event) => setSortBy(event.target.value)}><option>Featured</option><option>Price: Low to high</option><option>Price: High to low</option><option>Name: A–Z</option></select></div></div>
+          <div className="catalogue-toolbar"><span><strong>{displayedProducts.length}</strong> products found</span><div><label htmlFor="sort-products">Sort by</label><select id="sort-products" value={sortBy} onChange={(event) => setSortBy(event.target.value)}><option>Featured</option><option>Price: Low to high</option><option>Price: High to low</option><option>Name: A�Z</option></select></div></div>
           {displayedProducts.length ? <div className="shop-product-grid">{displayedProducts.map((product) => <div className="shop-product-item" key={product.name}><span className="shop-category-label">{productCategories[product.name]}</span><ProductCard product={product} /></div>)}</div> : <div className="shop-empty"><span><Icon name="search" size={28} /></span><h3>No products found</h3><p>Try another search or explore all categories.</p><Button onClick={() => { setShopQuery(""); setActiveShopCategory("All products"); }}>View all products</Button></div>}
         </section>
 
         <section className="shop-guidance">
-          <div className="container shop-guidance-grid"><div className="shop-guidance-image"><img src={photos.doctorTwo} alt="Bioaradhya wellness specialist" /><span><i /> Doctors available today</span></div><div><span className="eyebrow">Need help choosing?</span><h2>You don’t have to figure it out alone.</h2><p>Homeopathy is personal. Speak with a qualified practitioner who can understand your symptoms, history, and wellness goals before suggesting the right next step.</p><ul><li><Icon name="check" /> Private one-to-one consultation</li><li><Icon name="check" /> Personalised care guidance</li><li><Icon name="check" /> Thoughtful follow-up support</li></ul><a className="btn btn-lime" href="/#consult">Consult a doctor <Icon name="arrow" /></a></div></div>
+          <div className="container shop-guidance-grid"><div className="shop-guidance-image"><img src="/doctor-mascot.png" alt="Bioaradhya wellness specialist" /><span><i /> Doctors available today</span></div><div><span className="eyebrow">Need help choosing?</span><h2>You don�t have to figure it out alone.</h2><p>Homeopathy is personal. Speak with a qualified practitioner who can understand your symptoms, history, and wellness goals before suggesting the right next step.</p><ul><li><Icon name="check" /> Private one-to-one consultation</li><li><Icon name="check" /> Personalised care guidance</li><li><Icon name="check" /> Thoughtful follow-up support</li></ul><a className="btn btn-lime" href="/#consult">Consult a doctor <Icon name="arrow" /></a></div></div>
         </section>
 
         <section className="shop-categories container">
@@ -1464,8 +1514,8 @@ function ShopPage() {
 
       <footer className="footer">
         <div className="container">
-          <div className="footer-grid"><div className="footer-about"><a className="brand footer-brand" href="#/"><img src="/logo.jpeg" alt="Bioaradhya Logo" className="brand-logo" /></a><p>A brand of Bioaradhya Private Limited. Modern homeopathy rooted in thoughtful care. Helping families feel better, gently and naturally.</p><div className="social-icons"><button><Icon name="instagram" /></button><button>f</button><button>in</button></div></div><div><h3>Shop</h3><a href="#/shop">All products</a><a href="#/shop">Best sellers</a><a href="#/concerns">Health concerns</a><a href="#/shop">Wellness combos</a></div><div><h3>Care</h3><a href="/#consult">Book consultation</a><a href="#/about">Our doctors</a><a href="#/contact">Care support</a></div><div><h3>Company</h3><a href="#/about">About us</a><a href="/about#philosophy">Our philosophy</a><a href="#/contact">Contact</a></div><div><h3>Contact</h3><a href="tel:+919876543210">+91 98765 43210</a><a href="mailto:care@bioaradhya.in">care@bioaradhya.in</a><p>Mon–Sat, 9am–7pm</p></div></div>
-          <div className="footer-bottom"><span>© 2026 Bioaradhya Private Limited. All rights reserved.</span><span>Privacy policy &nbsp; Terms of use &nbsp; Shipping policy</span></div>
+          <div className="footer-grid"><div className="footer-about"><a className="brand footer-brand" href="#/"><img src="/logo.jpeg" alt="Bioaradhya Logo" className="brand-logo" /></a><p>A brand of Bioaradhya Private Limited. Modern homeopathy rooted in thoughtful care. Helping families feel better, gently and naturally.</p><div className="social-icons"><button><Icon name="instagram" /></button><button>f</button><button>in</button></div></div><div><h3>Shop</h3><a href="#/shop">All products</a><a href="#/shop">Best sellers</a><a href="#/concerns">Health concerns</a><a href="#/shop">Wellness combos</a></div><div><h3>Care</h3><a href="/#consult">Book consultation</a><a href="#/about">Our doctors</a><a href="#/contact">Care support</a></div><div><h3>Company</h3><a href="#/about">About us</a><a href="/about#philosophy">Our philosophy</a><a href="#/contact">Contact</a></div><div><h3>Contact</h3><a href="tel:+919876543210">+91 98765 43210</a><a href="mailto:care@bioaradhya.in">care@bioaradhya.in</a><p>Mon�Sat, 9am�7pm</p></div></div>
+          <div className="footer-bottom"><span>� 2026 Bioaradhya Private Limited. All rights reserved.</span><span>Privacy policy &nbsp; Terms of use &nbsp; Shipping policy</span></div>
         </div>
       </footer>
     </div>

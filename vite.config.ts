@@ -20,6 +20,27 @@ export default defineConfig(({ mode }) => {
       outDir: 'dist',
       assetsDir: 'assets',
       copyPublicDir: true,
+      // Performance optimizations
+      cssCodeSplit: true,
+      rollupOptions: {
+        output: {
+          manualChunks(id) {
+            if (id.includes('node_modules')) {
+              if (id.includes('react') || id.includes('react-dom')) {
+                return 'vendor-react';
+              }
+              if (id.includes('@emailjs')) {
+                return 'vendor-emailjs';
+              }
+              return 'vendor';
+            }
+          },
+        },
+      },
+      // Compression
+      chunkSizeWarningLimit: 1000,
+      // Asset optimization
+      assetsInlineLimit: 4096,
     },
     plugins: [
 react(),

@@ -1,4 +1,4 @@
-import { FormEvent, ReactNode, useEffect, useMemo, useState } from "react";
+import { FormEvent, ReactNode, useEffect, useMemo, useState, memo, useCallback } from "react";
 import emailjs from '@emailjs/browser';
 
 // Images from public folder - these paths work in both dev and production
@@ -37,8 +37,8 @@ type IconName =
   | "menu"
   | "close";
 
-function Icon({ name, size = 18 }: { name: IconName; size?: number }) {
-  const paths: Record<IconName, ReactNode> = {
+const Icon = memo(function Icon({ name, size = 18 }: { name: IconName; size?: number }) {
+  const paths: Record<IconName, ReactNode> = useMemo(() => ({
     search: <><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></>,
     bag: <><path d="M6 8h12l1 12H5L6 8Z" /><path d="M9 9V6a3 3 0 0 1 6 0v3" /></>,
     user: <><circle cx="12" cy="8" r="4" /><path d="M4 21a8 8 0 0 1 16 0" /></>,
@@ -53,13 +53,13 @@ function Icon({ name, size = 18 }: { name: IconName; size?: number }) {
     instagram: <><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.5 6.5h.01" /></>,
     menu: <><path d="M4 7h16M4 12h16M4 17h16" /></>,
     close: <path d="m6 6 12 12M18 6 6 18" />,
-  };
+  }), []);
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       {paths[name]}
     </svg>
   );
-}
+});
 
 const photos = {
   doctor: "https://images.unsplash.com/photo-1623854767648-e7bb8009f0db?auto=format&fit=crop&w=1100&q=90",

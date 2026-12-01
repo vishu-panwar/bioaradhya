@@ -113,235 +113,781 @@ interface ProductData {
 const PRODUCT_CATALOG: ProductData[] = [
   // --- PRODUCT 1 -------------------------------------------
   {
-    name: "Asthamax Drops",
-    use: "For respiratory problems",
-    price: "₹165",
-    oldPrice: "₹190",
-    category: "Respiratory Care",
-    tag: "Save 13%",
-    image: asthamaxImg,
-    gallery: [asthamaxImg, asthamaxMascotImg],
+    name: "Thyrodx",
+    use: "Thyroid health support",
+    price: "₹345",
+    oldPrice: "₹410",
+    category: "Women's Health",
+    tag: "Bestseller",
+    image: "/website images/Product 1 Thyrodx.jpeg",
+    gallery: ["/website images/Product 1 Thyrodx.jpeg"],
     composition: [
-      "Aspidosperma 3x",
-      "Blatta Orientalis Q",
-      "Grindelia Robusta 3x",
-      "Ipecacuanha 3x",
-      "Lobelia Inflata 3x",
-      "Senega 3x",
-      "Yerba Santa Q",
+      "Phytolacca Q",
+      "Fucus Ves Q",
+      "Thyroidinum 3x",
     ],
-    presentation: "30ML pack",
-    dosage: "20 drops 4 times daily or as directed by the physician",
+    presentation: "30ML drops",
+    dosage: "15 drops twice daily or as directed by the physician",
     overview:
-      "Asthamax Drops is a carefully formulated homeopathic preparation designed to support respiratory wellness. This blend combines traditional homeopathic ingredients known for their role in addressing respiratory concerns, making it a trusted companion for those seeking natural support for breathing comfort.",
+      "Thyrodx supports healthy thyroid function and metabolism naturally. Formulated with traditional homeopathic ingredients, it helps maintain hormonal balance and overall wellness.",
     benefits: [
-      "Supports healthy respiratory function",
-      "May help ease breathing discomfort",
-      "Complements a holistic respiratory care routine",
-      "Gentle formulation suitable for regular use under guidance",
+      "Supports thyroid health",
+      "Regulates metabolism",
+      "Improves energy levels",
+      "Safe for long-term use",
     ],
   },
 
   // --- PRODUCT 2 -------------------------------------------
   {
-    name: "Bio Combination No. 28",
-    use: "Everyday vitality tablets",
-    price: "₹210",
-    oldPrice: "₹245",
-    category: "Everyday Wellness",
-    tag: "Bestseller",
-    image: immunityDropsImg,
-    gallery: [immunityDropsImg, photos.bottles[1]],
+    name: "Mensofit Tonic",
+    use: "Women's wellness support",
+    price: "₹295",
+    oldPrice: "₹350",
+    category: "Women's Health",
+    tag: "Popular",
+    image: "/website images/Product 2 Mensofit Tonic.jpeg",
+    gallery: ["/website images/Product 2 Mensofit Tonic.jpeg"],
     composition: [
-      "Calcarea Phosphorica 3x",
-      "Ferrum Phosphoricum 3x",
-      "Kali Phosphoricum 3x",
-      "Magnesia Phosphorica 3x",
-      "Natrum Phosphoricum 3x",
+      "Pulsatilla 30C",
+      "Sepia 30C",
+      "Caulophyllum 30C",
     ],
-    presentation: "25g tablet pack",
-    dosage: "4 tablets 3 times daily or as directed by the physician",
+    presentation: "100ML tonic",
+    dosage: "1 teaspoon twice daily or as directed by the physician",
     overview:
-      "Bio Combination No. 28 is a classic biochemic formulation combining five phosphate tissue salts. Traditionally used to support general vitality, energy metabolism, and the body's natural restorative processes, it is a gentle everyday supplement suitable for adults and children alike.",
+      "Mensofit Tonic supports women's hormonal balance and reproductive health naturally. It addresses menstrual concerns and promotes overall wellness with a gentle, holistic approach.",
     benefits: [
-      "Supports general vitality and daily energy levels",
-      "Aids the body's natural restorative processes",
-      "Gentle biochemic formula suitable for all ages under guidance",
-      "Complements a balanced diet and wellness routine",
-      "No known side effects when used as directed",
+      "Supports hormonal balance",
+      "Eases menstrual discomfort",
+      "Reduces PMS symptoms",
+      "Safe for long-term use",
     ],
   },
 
   // --- PRODUCT 3 -------------------------------------------
   {
-    name: "Nux Vomica 30C",
-    use: "Digestive wellness drops",
-    price: "₹175",
-    oldPrice: "₹205",
-    category: "Digestive Care",
-    tag: "Save 15%",
-    image: immunityDropsImg,
-    gallery: [immunityDropsImg, photos.bottles[2]],
+    name: "Cholesto Tonic",
+    use: "Cholesterol management",
+    price: "₹365",
+    oldPrice: "₹435",
+    category: "Everyday Wellness",
+    tag: "Save 16%",
+    image: "/website images/Product 3 Cholesto Tonic.jpeg",
+    gallery: ["/website images/Product 3 Cholesto Tonic.jpeg"],
     composition: [
-      "Nux Vomica 30C (Poison nut � diluted)",
+      "Allium Sativum Q",
+      "Crataegus Q",
+      "Arjuna Q",
     ],
-    presentation: "30ML drops",
-    dosage: "10�15 drops in water 3 times daily or as directed by the physician",
+    presentation: "100ML tonic",
+    dosage: "1 teaspoon twice daily or as directed by the physician",
     overview:
-      "Nux Vomica 30C is one of homeopathy's most widely used constitutional remedies. It is classically indicated for digestive discomfort arising from irregular diet, sedentary habits, or excessive stimulants. Its gentle action makes it a valuable first-line support for a range of everyday digestive complaints.",
+      "Cholesto Tonic helps manage cholesterol levels naturally. This formulation supports cardiovascular health and promotes overall heart wellness with gentle, effective ingredients.",
     benefits: [
-      "May support relief from indigestion and acidity",
-      "Useful after dietary indiscretion or overindulgence",
-      "Traditionally indicated for nausea and stomach unease",
-      "Supports healthy liver and digestive organ function",
-      "Gentle and safe when used under professional guidance",
+      "Supports healthy cholesterol levels",
+      "Promotes heart health",
+      "Improves circulation",
+      "Safe supportive therapy",
     ],
   },
 
   // --- PRODUCT 4 -------------------------------------------
   {
-    name: "Hair & Scalp Wellness",
-    use: "Nourishing homeopathic blend",
-    price: "₹349",
-    oldPrice: "₹399",
-    category: "Skin & Hair",
+    name: "UTI",
+    use: "Urinary tract health",
+    price: "₹285",
+    oldPrice: "₹340",
+    category: "Everyday Wellness",
     tag: "Popular",
-    image: photos.bottles[3],
-    gallery: [photos.bottles[3], photos.bottles[0]],
+    image: "/website images/Product 4 UTI.jpeg",
+    gallery: ["/website images/Product 4 UTI.jpeg"],
     composition: [
-      "Acidum Phosphoricum 3x",
-      "Arnica Montana Q",
-      "Lycopodium Clavatum 3x",
-      "Natrum Muriaticum 3x",
-      "Wiesbaden Q",
+      "Cantharis 30C",
+      "Berberis Vul Q",
+      "Equisetum Q",
     ],
     presentation: "30ML drops",
-    dosage: "15 drops twice daily in water or as directed by the physician",
+    dosage: "15 drops 3 times daily in water or as directed by the physician",
     overview:
-      "Hair & Scalp Wellness is a homeopathic blend specifically designed to address common concerns related to hair thinning, scalp health, and hair vitality. Formulated with traditional homeopathic ingredients, it nourishes from within, supporting stronger, healthier hair over time with consistent use.",
+      "UTI provides natural support for urinary tract health. This formulation addresses urinary discomfort and promotes healthy urinary function with gentle, effective homeopathic ingredients.",
     benefits: [
-      "Helps address hair thinning and excessive hair fall",
-      "Nourishes the scalp and strengthens hair roots",
-      "Supports healthy hair growth cycles",
-      "Useful for dryness, dandruff, and scalp irritation",
-      "Gentle formula for long-term use under guidance",
+      "Supports urinary tract wellness",
+      "Eases discomfort",
+      "Reduces inflammation",
+      "Safe for regular use under guidance",
     ],
   },
 
   // --- PRODUCT 5 -------------------------------------------
   {
-    name: "Calendula Mother Tincture",
-    use: "Skin soothing care",
-    price: "₹225",
-    oldPrice: "₹260",
-    category: "Skin & Hair",
-    tag: "Save 14%",
-    image: photos.bottles[4],
-    gallery: [photos.bottles[4], photos.bottles[5]],
+    name: "Cholesterol",
+    use: "Lipid profile management",
+    price: "₹355",
+    oldPrice: "₹420",
+    category: "Everyday Wellness",
+    tag: "Save 15%",
+    image: "/website images/Product 5 Cholesterol.jpeg",
+    gallery: ["/website images/Product 5 Cholesterol.jpeg"],
     composition: [
-      "Calendula Officinalis Q (Mother Tincture)",
+      "Allium Sativum Q",
+      "Crataegus Q",
+      "Arjuna Q",
     ],
-    presentation: "30ML mother tincture",
-    dosage: "10 drops in water twice daily or apply diluted externally as directed by the physician",
+    presentation: "30ML drops",
+    dosage: "15 drops twice daily in water or as directed by the physician",
     overview:
-      "Calendula Mother Tincture (Calendula Officinalis Q) is derived from marigold flowers and is one of the most trusted topical and internal remedies in homeopathy. Renowned for its soothing and healing properties, it is widely used to support healthy skin, minor wounds, and inflammatory skin concerns.",
+      "Cholesterol supports healthy lipid profiles and cardiovascular wellness. This natural formulation helps manage cholesterol levels while promoting overall heart health with gentle, effective ingredients.",
     benefits: [
-      "Soothes minor skin irritations, rashes, and redness",
-      "Supports natural wound healing and tissue repair",
-      "Useful for dry or sensitive skin conditions",
-      "Anti-inflammatory properties for skin wellness",
-      "Can be used both internally and topically under guidance",
+      "Supports healthy cholesterol levels",
+      "Promotes cardiovascular health",
+      "Improves lipid metabolism",
+      "Safe for long-term supportive use",
     ],
   },
 
   // --- PRODUCT 6 -------------------------------------------
   {
-    name: "SBL Liv-T Support",
-    use: "Daily liver wellness",
-    price: "₹289",
+    name: "Ashamax",
+    use: "Respiratory wellness",
+    price: "₹285",
     oldPrice: "₹340",
-    category: "Digestive Care",
-    tag: "Save 15%",
-    image: photos.bottles[5],
-    gallery: [photos.bottles[5], photos.bottles[6]],
+    category: "Respiratory Care",
+    tag: "Top rated",
+    image: "/website images/Product 6 Ashamax.jpeg",
+    gallery: ["/website images/Product 6 Ashamax.jpeg"],
     composition: [
-      "Andrographis Paniculata Q",
-      "Berberis Vulgaris Q",
-      "Carduus Marianus Q",
-      "Chelidonium Majus 3x",
-      "Lycopodium Clavatum 3x",
+      "Blatta Orientalis Q",
+      "Aspidosperma Q",
+      "Lobelia Inflata Q",
+      "Justicia Adhatoda Q",
+      "Ipecacuanha 3x",
     ],
-    presentation: "100ML syrup",
-    dosage: "2 teaspoons (10ml) twice daily with water before meals or as directed by the physician",
+    presentation: "30ML drops",
+    dosage: "15 drops 3 times daily or as directed by the physician",
     overview:
-      "SBL Liv-T Support is a comprehensive homeopathic liver tonic combining herbs traditionally used in hepatic care. It supports the liver's natural detoxification processes, aids in improving digestion, and helps maintain healthy liver function for day-to-day wellness.",
+      "Ashamax is a comprehensive homeopathic respiratory formula combining traditional botanicals to support breathing comfort. It addresses respiratory discomfort with a gentle, holistic approach.",
     benefits: [
-      "Supports healthy liver function and detoxification",
-      "Aids in management of appetite and sluggish digestion",
-      "May help with symptoms of liver congestion and fatty liver",
-      "Gentle tonic suitable for regular preventive use",
-      "Supports overall digestive health and wellbeing",
+      "Supports ease of breathing",
+      "Helps with respiratory discomfort",
+      "Combines herbal extracts",
+      "Gentle non-habit-forming formula",
     ],
   },
 
   // --- PRODUCT 7 -------------------------------------------
   {
-    name: "Stress & Sleep Drops",
-    use: "Calm nights, brighter days",
-    price: "₹320",
-    oldPrice: "₹375",
-    category: "Mind & Sleep",
-    tag: "Top rated",
-    image: photos.bottles[6],
-    gallery: [photos.bottles[6], photos.bottles[7]],
+    name: "Allerx",
+    use: "Natural allergy relief",
+    price: "₹235",
+    oldPrice: "₹280",
+    category: "Immunity",
+    tag: "Popular",
+    image: "/website images/Product 7 Allerx.jpeg",
+    gallery: ["/website images/Product 7 Allerx.jpeg"],
     composition: [
-      "Avena Sativa Q",
-      "Coffea Cruda 30",
-      "Ignatia Amara 30",
-      "Kali Phosphoricum 3x",
-      "Passiflora Incarnata Q",
+      "Allium Cepa 30C",
+      "Euphrasia Q",
+      "Sabadilla 30C",
     ],
     presentation: "30ML drops",
-    dosage: "15 drops in water 3 times daily, with an extra dose at bedtime, or as directed by the physician",
+    dosage: "15 drops 3-4 times daily or as directed by the physician",
     overview:
-      "Stress & Sleep Drops is a thoughtfully blended homeopathic preparation combining calming botanical extracts with classical remedies for emotional balance and restful sleep. Ideal for those experiencing stress-related sleeplessness, restlessness, or mild anxiety, it works gently without the risk of dependency.",
+      "Allerx provides effective relief from seasonal allergies naturally. This formulation addresses common allergy symptoms with gentle, non-drowsy ingredients suitable for all ages.",
     benefits: [
-      "Supports relaxation and reduces stress-related tension",
-      "May help ease difficulty falling or staying asleep",
-      "Gentle non-habit-forming formula",
-      "Addresses irritability and emotional imbalance",
-      "Suitable for adults experiencing lifestyle-related stress",
+      "Relieves sneezing and watery eyes",
+      "Reduces allergic reactions",
+      "Non-drowsy formula",
+      "Safe for all ages",
     ],
   },
 
   // --- PRODUCT 8 -------------------------------------------
   {
-    name: "Immune Care Combo",
-    use: "Seasonal wellness support",
-    price: "₹499",
-    oldPrice: "₹590",
+    name: "Infection",
+    use: "Immune defense support",
+    price: "₹245",
+    oldPrice: "₹290",
     category: "Immunity",
-    tag: "Save 16%",
-    image: photos.bottles[7],
-    gallery: [photos.bottles[7], photos.bottles[0]],
+    tag: "Bestseller",
+    image: "/website images/Product 8 Infection.jpeg",
+    gallery: ["/website images/Product 8 Infection.jpeg"],
     composition: [
       "Echinacea Q",
-      "Influenzinum 200",
-      "Justicia Adhatoda Q",
-      "Ocimum Sanctum Q",
+      "Baptisia Q",
       "Thuja Occidentalis 30",
     ],
-    presentation: "Combo pack (2 x 30ML)",
-    dosage: "15 drops of each preparation in water twice daily or as directed by the physician",
+    presentation: "30ML drops",
+    dosage: "15 drops twice daily or as directed by the physician",
     overview:
-      "Immune Care Combo is a curated two-bottle system designed to support the body's natural defences through seasonal changes and periods of increased susceptibility. Combining immunostimulant botanicals with classical homeopathic remedies, it provides comprehensive support for adults and children above 12 years.",
+      "Infection provides natural support for the body's immune defenses. This formulation helps protect against infections and supports recovery with gentle, effective homeopathic ingredients.",
     benefits: [
-      "Strengthens the body's natural immune defences",
-      "Supports recovery during seasonal illness",
-      "Reduces susceptibility to recurrent infections",
-      "Combines preventive and supportive homeopathic action",
-      "Suitable for adults and children above 12 years under guidance",
+      "Strengthens immune defenses",
+      "Supports recovery",
+      "Reduces susceptibility to infections",
+      "Safe for regular use",
     ],
+  },
+
+  // --- PRODUCT 9 -------------------------------------------
+  {
+    name: "Hair Care",
+    use: "Nourishment and growth",
+    price: "₹325",
+    oldPrice: "₹385",
+    category: "Skin & Hair",
+    tag: "Top Rated",
+    image: "/website images/Product 9 Hair Care.jpeg",
+    gallery: ["/website images/Product 9 Hair Care.jpeg"],
+    composition: ["Arnica Q", "Jaborandi Q", "Lycopodium 3x"],
+    presentation: "100ML tonic",
+    dosage: "1 teaspoon twice daily or as directed by the physician",
+    overview: "Hair Care nourishes follicles and promotes healthy hair growth naturally.",
+    benefits: ["Reduces hair fall", "Stimulates growth", "Strengthens roots", "Improves texture"],
+  },
+
+  // --- PRODUCT 10 -------------------------------------------
+  {
+    name: "UT Fibro",
+    use: "Urinary tract wellness",
+    price: "₹315",
+    oldPrice: "₹375",
+    category: "Everyday Wellness",
+    tag: "Save 16%",
+    image: "/website images/Product 10 UT Fibro.jpeg",
+    gallery: ["/website images/Product 10 UT Fibro.jpeg"],
+    composition: ["Berberis Vul Q", "Lycopodium 30C", "Cantharis 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops 3 times daily or as directed by the physician",
+    overview: "UT Fibro supports urinary tract health and helps manage discomfort naturally.",
+    benefits: ["Eases urinary discomfort", "Supports tract wellness", "Reduces inflammation", "Safe supportive care"],
+  },
+
+  // --- PRODUCT 11 -------------------------------------------
+  {
+    name: "Jointos",
+    use: "Joint health and mobility",
+    price: "₹285",
+    oldPrice: "₹340",
+    category: "Everyday Wellness",
+    tag: "Popular",
+    image: "/website images/Product 11 Jointos.jpeg",
+    gallery: ["/website images/Product 11 Jointos.jpeg"],
+    composition: ["Rhus Tox 30C", "Bryonia 30C", "Ruta 30C"],
+    presentation: "30ML drops",
+    dosage: "15-20 drops 3 times daily or as directed by the physician",
+    overview: "Jointos manages joint pain, stiffness, and inflammation naturally for better mobility.",
+    benefits: ["Relieves joint pain", "Reduces inflammation", "Improves mobility", "Safe long-term use"],
+  },
+
+  // --- PRODUCT 12 -------------------------------------------
+  {
+    name: "Immunity",
+    use: "Natural defense booster",
+    price: "₹245",
+    oldPrice: "₹290",
+    category: "Immunity",
+    tag: "Bestseller",
+    image: "/website images/Product 12 Immunity.jpeg",
+    gallery: ["/website images/Product 12 Immunity.jpeg"],
+    composition: ["Echinacea Angustifolia Q", "Baptisia Tinctoria Q", "Thuja Occidentalis 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops twice daily or as directed by the physician",
+    overview: "Immunity strengthens your body's natural defense mechanisms against infections.",
+    benefits: ["Strengthens immunity", "Protects against infections", "Safe for long-term use", "Suitable for all ages"],
+  },
+
+  // --- PRODUCT 13 -------------------------------------------
+  {
+    name: "WartX",
+    use: "Wart removal support",
+    price: "₹225",
+    oldPrice: "₹270",
+    category: "Skin & Hair",
+    tag: "Save 17%",
+    image: "/website images/Product 13 WartX.jpeg",
+    gallery: ["/website images/Product 13 WartX.jpeg"],
+    composition: ["Thuja Q", "Antimonium Crud 30C", "Causticum 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops twice daily or as directed by the physician",
+    overview: "WartX helps remove warts and skin growths naturally and safely.",
+    benefits: ["Removes warts", "Safe application", "Prevents recurrence", "Gentle formula"],
+  },
+
+  // --- PRODUCT 14 -------------------------------------------
+  {
+    name: "Sciatica",
+    use: "Nerve pain relief",
+    price: "₹295",
+    oldPrice: "₹350",
+    category: "Everyday Wellness",
+    tag: "Popular",
+    image: "/website images/Product 14 Sciatica.jpeg",
+    gallery: ["/website images/Product 14 Sciatica.jpeg"],
+    composition: ["Colocynth 30C", "Hypericum 30C", "Mag Phos 6x"],
+    presentation: "30ML drops",
+    dosage: "15-20 drops 3 times daily or as directed by the physician",
+    overview: "Sciatica provides relief from sciatic nerve pain and leg discomfort naturally.",
+    benefits: ["Relieves nerve pain", "Reduces radiating pain", "Improves mobility", "Safe long-term use"],
+  },
+
+  // --- PRODUCT 15 -------------------------------------------
+  {
+    name: "Glow More",
+    use: "Radiant healthy skin",
+    price: "₹285",
+    oldPrice: "₹340",
+    category: "Skin & Hair",
+    tag: "Top Rated",
+    image: "/website images/Product 15 Glow More.jpeg",
+    gallery: ["/website images/Product 15 Glow More.jpeg"],
+    composition: ["Berberis Aqui Q", "Sulphur 30C", "Sarsaparilla Q"],
+    presentation: "30ML drops",
+    dosage: "15 drops twice daily or as directed by the physician",
+    overview: "Glow More promotes clear, healthy, and radiant skin from within naturally.",
+    benefits: ["Promotes clear skin", "Reduces acne", "Purifies blood", "Improves texture"],
+  },
+
+  // --- PRODUCT 16 -------------------------------------------
+  {
+    name: "Stone R",
+    use: "Kidney stone care",
+    price: "₹315",
+    oldPrice: "₹375",
+    category: "Everyday Wellness",
+    tag: "Save 16%",
+    image: "/website images/Product 16 Stone R.jpeg",
+    gallery: ["/website images/Product 16 Stone R.jpeg"],
+    composition: ["Berberis Vul Q", "Lycopodium 30C", "Hydrangea Q"],
+    presentation: "30ML drops",
+    dosage: "15 drops 3 times daily or as directed by the physician",
+    overview: "Stone R helps dissolve kidney stones and prevents formation naturally.",
+    benefits: ["Dissolves stones", "Prevents formation", "Eases urinary pain", "Supports kidney health"],
+  },
+
+  // --- PRODUCT 17 -------------------------------------------
+  {
+    name: "Liver Fit",
+    use: "Liver health support",
+    price: "₹295",
+    oldPrice: "₹350",
+    category: "Digestive Care",
+    tag: "Popular",
+    image: "/website images/Product 17 Liver Fit.jpeg",
+    gallery: ["/website images/Product 17 Liver Fit.jpeg"],
+    composition: ["Chelidonium Q", "Carduus Q", "Taraxacum Q"],
+    presentation: "30ML drops",
+    dosage: "15 drops 3 times daily or as directed by the physician",
+    overview: "Liver Fit supports liver cleansing and improves digestion naturally.",
+    benefits: ["Supports detoxification", "Improves digestion", "Reduces congestion", "Safe regular use"],
+  },
+
+  // --- PRODUCT 18 -------------------------------------------
+  {
+    name: "Sineox",
+    use: "Sinus congestion relief",
+    price: "₹225",
+    oldPrice: "₹270",
+    category: "Respiratory Care",
+    tag: "Save 17%",
+    image: "/website images/Product 18 Sineox.jpeg",
+    gallery: ["/website images/Product 18 Sineox.jpeg"],
+    composition: ["Kali Bich 30C", "Hydrastis Q", "Pulsatilla 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops 4 times daily or as directed by the physician",
+    overview: "Sineox clears blocked sinuses and reduces inflammation naturally.",
+    benefits: ["Clears congestion", "Reduces sinus pain", "Addresses chronic sinusitis", "Safe seasonal use"],
+  },
+
+  // --- PRODUCT 19 -------------------------------------------
+  {
+    name: "Ovary Cyst",
+    use: "Ovarian health support",
+    price: "₹335",
+    oldPrice: "₹395",
+    category: "Women's Health",
+    tag: "Popular",
+    image: "/website images/Product 19 Ovary Cyst.jpeg",
+    gallery: ["/website images/Product 19 Ovary Cyst.jpeg"],
+    composition: ["Apis Mel 30C", "Lachesis 30C", "Thuja 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops twice daily or as directed by the physician",
+    overview: "Ovary Cyst provides natural support for ovarian health and cyst management.",
+    benefits: ["Supports ovarian health", "Reduces discomfort", "Natural management", "Safe supportive care"],
+  },
+
+  // --- PRODUCT 20 -------------------------------------------
+  {
+    name: "Skin Care",
+    use: "Healthy radiant skin",
+    price: "₹275",
+    oldPrice: "₹330",
+    category: "Skin & Hair",
+    tag: "Bestseller",
+    image: "/website images/Product 20 Skin Care.jpeg",
+    gallery: ["/website images/Product 20 Skin Care.jpeg"],
+    composition: ["Berberis Aqui Q", "Sulphur 30C", "Graphites 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops twice daily or as directed by the physician",
+    overview: "Skin Care promotes healthy, clear, and radiant skin naturally.",
+    benefits: ["Clears skin problems", "Reduces blemishes", "Improves complexion", "Safe long-term use"],
+  },
+
+  // --- PRODUCT 21 -------------------------------------------
+  {
+    name: "Rheumatic P",
+    use: "Arthritis pain relief",
+    price: "₹305",
+    oldPrice: "₹365",
+    category: "Everyday Wellness",
+    tag: "Top Rated",
+    image: "/website images/Product 21 Rheumatic P.jpeg",
+    gallery: ["/website images/Product 21 Rheumatic P.jpeg"],
+    composition: ["Rhus Tox 30C", "Ledum 30C", "Colchicum 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops 3 times daily or as directed by the physician",
+    overview: "Rheumatic P reduces rheumatic and arthritic pain effectively.",
+    benefits: ["Reduces pain", "Improves mobility", "Eases stiffness", "Safe long-term"],
+  },
+
+  // --- PRODUCT 22 -------------------------------------------
+  {
+    name: "Fat Off",
+    use: "Weight management support",
+    price: "₹355",
+    oldPrice: "₹420",
+    category: "Everyday Wellness",
+    tag: "Popular",
+    image: "/website images/Product 22 Fat Off.jpeg",
+    gallery: ["/website images/Product 22 Fat Off.jpeg"],
+    composition: ["Phytolacca Q", "Fucus Ves Q", "Calcarea Carb 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops 3 times daily or as directed by the physician",
+    overview: "Fat Off aids in healthy weight management naturally.",
+    benefits: ["Supports metabolism", "Reduces cravings", "Aids weight management", "Safe therapy"],
+  },
+
+  // --- PRODUCT 23 -------------------------------------------
+  {
+    name: "Leucor D",
+    use: "Women's wellness support",
+    price: "₹285",
+    oldPrice: "₹340",
+    category: "Women's Health",
+    tag: "Save 16%",
+    image: "/website images/Product 23 Leucor D.jpeg",
+    gallery: ["/website images/Product 23 Leucor D.jpeg"],
+    composition: ["Pulsatilla 30C", "Sepia 30C", "Calcarea Carb 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops twice daily or as directed by the physician",
+    overview: "Leucor D supports women's health and addresses leucorrhea naturally.",
+    benefits: ["Addresses discharge", "Improves health", "Safe supportive care", "Gentle formula"],
+  },
+
+  // --- PRODUCT 24 -------------------------------------------
+  {
+    name: "Tumor",
+    use: "Growth management support",
+    price: "₹395",
+    oldPrice: "₹470",
+    category: "Everyday Wellness",
+    tag: "New Launch",
+    image: "/website images/Product 24 Tumor.jpeg",
+    gallery: ["/website images/Product 24 Tumor.jpeg"],
+    composition: ["Thuja 30C", "Phytolacca 30C", "Conium 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops twice daily or as directed by the physician",
+    overview: "Tumor provides natural support for managing abnormal growths.",
+    benefits: ["Supports natural healing", "Addresses growths", "Safe supportive therapy", "Gentle formula"],
+  },
+
+  // --- PRODUCT 25 -------------------------------------------
+  {
+    name: "BP Care",
+    use: "Blood pressure support",
+    price: "₹345",
+    oldPrice: "₹410",
+    category: "Everyday Wellness",
+    tag: "Top Rated",
+    image: "/website images/Product 25 BP Care.jpeg",
+    gallery: ["/website images/Product 25 BP Care.jpeg"],
+    composition: ["Rauwolfia Q", "Crataegus Q", "Baryta Mur 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops 3 times daily or as directed by the physician",
+    overview: "BP Care helps maintain healthy blood pressure levels naturally.",
+    benefits: ["Supports BP balance", "Promotes heart health", "Reduces stress", "Safe supportive care"],
+  },
+
+  // --- PRODUCT 26 -------------------------------------------
+  {
+    name: "Power ON",
+    use: "Energy and vitality boost",
+    price: "₹325",
+    oldPrice: "₹385",
+    category: "Everyday Wellness",
+    tag: "Bestseller",
+    image: "/website images/Product 26 Power ON.jpeg",
+    gallery: ["/website images/Product 26 Power ON.jpeg"],
+    composition: ["Ashwagandha Q", "Avena Sativa Q", "Ginseng Q"],
+    presentation: "30ML drops",
+    dosage: "15 drops twice daily or as directed by the physician",
+    overview: "Power ON boosts energy, stamina, and overall vitality naturally.",
+    benefits: ["Increases energy", "Reduces fatigue", "Improves stamina", "Safe daily use"],
+  },
+
+  // --- PRODUCT 27 -------------------------------------------
+  {
+    name: "Leucoderma",
+    use: "Skin pigmentation support",
+    price: "₹365",
+    oldPrice: "₹435",
+    category: "Skin & Hair",
+    tag: "Popular",
+    image: "/website images/Product 27 Leucoderma.jpeg",
+    gallery: ["/website images/Product 27 Leucoderma.jpeg"],
+    composition: ["Arsenic Sulph Flav 30C", "Hydrocotyle Q", "Psoralea Q"],
+    presentation: "30ML drops",
+    dosage: "15 drops twice daily or as directed by the physician",
+    overview: "Leucoderma supports natural pigmentation and addresses vitiligo.",
+    benefits: ["Supports pigmentation", "Addresses white patches", "Natural therapy", "Safe long-term use"],
+  },
+
+  // --- PRODUCT 28 -------------------------------------------
+  {
+    name: "Heart Care",
+    use: "Cardiovascular wellness",
+    price: "₹375",
+    oldPrice: "₹445",
+    category: "Everyday Wellness",
+    tag: "Top Rated",
+    image: "/website images/Product 28 Heart Care.jpeg",
+    gallery: ["/website images/Product 28 Heart Care.jpeg"],
+    composition: ["Crataegus Q", "Arjuna Q", "Strophanthus Q"],
+    presentation: "30ML drops",
+    dosage: "15 drops 3 times daily or as directed by the physician",
+    overview: "Heart Care supports cardiovascular health and heart function naturally.",
+    benefits: ["Supports heart health", "Improves circulation", "Reduces palpitations", "Safe supportive therapy"],
+  },
+
+  // --- PRODUCT 29 -------------------------------------------
+  {
+    name: "Cervo Go",
+    use: "Neck and spine care",
+    price: "₹295",
+    oldPrice: "₹350",
+    category: "Everyday Wellness",
+    tag: "Popular",
+    image: "/website images/Product 29 Cervo Go.jpeg",
+    gallery: ["/website images/Product 29 Cervo Go.jpeg"],
+    composition: ["Rhus Tox 30C", "Hypericum 30C", "Ruta 30C"],
+    presentation: "30ML drops",
+    dosage: "15-20 drops 3 times daily or as directed by the physician",
+    overview: "Cervo Go provides relief from cervical pain and stiffness naturally.",
+    benefits: ["Relieves neck pain", "Reduces stiffness", "Improves mobility", "Safe long-term use"],
+  },
+
+  // --- PRODUCT 30 -------------------------------------------
+  {
+    name: "Gas Go",
+    use: "Digestive comfort",
+    price: "₹195",
+    oldPrice: "₹235",
+    category: "Digestive Care",
+    tag: "Save 17%",
+    image: "/website images/Product 30 Gas Go.jpeg",
+    gallery: ["/website images/Product 30 Gas Go.jpeg"],
+    composition: ["Carbo Veg 30C", "Lycopodium 30C", "China 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops 3 times daily or as directed by the physician",
+    overview: "Gas Go relieves gas, bloating, and indigestion naturally.",
+    benefits: ["Relieves gas and bloating", "Improves digestion", "Reduces discomfort", "Safe regular use"],
+  },
+
+  // --- PRODUCT 31 -------------------------------------------
+  {
+    name: "Migrain",
+    use: "Headache relief",
+    price: "₹265",
+    oldPrice: "₹315",
+    category: "Mind & Sleep",
+    tag: "Popular",
+    image: "/website images/Product 31 Migrain.jpeg",
+    gallery: ["/website images/Product 31 Migrain.jpeg"],
+    composition: ["Belladonna 30C", "Gelsemium 30C", "Spigelia 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops every 2 hours or as directed by the physician",
+    overview: "Migrain offers effective relief from migraine and severe headaches.",
+    benefits: ["Reduces migraine", "Quick relief", "Addresses nausea", "Prevents recurrence"],
+  },
+
+  // --- PRODUCT 32 -------------------------------------------
+  {
+    name: "Gall Bladder",
+    use: "Gallbladder health support",
+    price: "₹305",
+    oldPrice: "₹365",
+    category: "Digestive Care",
+    tag: "Save 16%",
+    image: "/website images/Product 32 Gall Bladder.jpeg",
+    gallery: ["/website images/Product 32 Gall Bladder.jpeg"],
+    composition: ["Chelidonium Q", "Carduus Q", "Chionanthus Q"],
+    presentation: "30ML drops",
+    dosage: "15 drops 3 times daily or as directed by the physician",
+    overview: "Gall Bladder supports gallbladder health and addresses related discomfort.",
+    benefits: ["Supports gallbladder", "Reduces discomfort", "Improves digestion", "Safe supportive care"],
+  },
+
+  // --- PRODUCT 33 -------------------------------------------
+  {
+    name: "Cold Care",
+    use: "Cold and flu relief",
+    price: "₹195",
+    oldPrice: "₹235",
+    category: "Respiratory Care",
+    tag: "Save 17%",
+    image: "/website images/Product 33 Cold Care.jpeg",
+    gallery: ["/website images/Product 33 Cold Care.jpeg"],
+    composition: ["Bryonia 30C", "Phosphorus 30C", "Rumex 3x"],
+    presentation: "30ML drops",
+    dosage: "15-20 drops 4 times daily or as directed by the physician",
+    overview: "Cold Care provides fast relief from cough, cold, and throat irritation.",
+    benefits: ["Relieves cough", "Reduces cold symptoms", "Clears congestion", "Soothes throat"],
+  },
+
+  // --- PRODUCT 34 -------------------------------------------
+  {
+    name: "Diabolox",
+    use: "Blood sugar management",
+    price: "₹365",
+    oldPrice: "₹435",
+    category: "Everyday Wellness",
+    tag: "New Launch",
+    image: "/website images/Product 34 Diabolox.jpeg",
+    gallery: ["/website images/Product 34 Diabolox.jpeg"],
+    composition: ["Syzygium Q", "Gymnema Q", "Cephalandra Q"],
+    presentation: "30ML drops",
+    dosage: "15 drops 3 times daily or as directed by the physician",
+    overview: "Diabolox aids in managing blood sugar levels naturally.",
+    benefits: ["Supports blood sugar", "Reduces thirst", "Improves energy", "Safe supportive use"],
+  },
+
+  // --- PRODUCT 35 -------------------------------------------
+  {
+    name: "Height Up",
+    use: "Growth support for children",
+    price: "₹275",
+    oldPrice: "₹330",
+    category: "Children's Care",
+    tag: "Popular",
+    image: "/website images/Product 35 Height Up.jpeg",
+    gallery: ["/website images/Product 35 Height Up.jpeg"],
+    composition: ["Calcarea Phos 3x", "Calcarea Carb 30C", "Silicea 6x"],
+    presentation: "25g tablet pack",
+    dosage: "2 tablets 3 times daily or as directed by the physician",
+    overview: "Height Up aids in healthy physical growth and development in children.",
+    benefits: ["Supports growth", "Strengthens bones", "Boosts immunity", "Safe for children"],
+  },
+
+  // --- PRODUCT 36 -------------------------------------------
+  {
+    name: "Toxigo",
+    use: "Natural detoxification",
+    price: "₹285",
+    oldPrice: "₹340",
+    category: "Everyday Wellness",
+    tag: "Save 16%",
+    image: "/website images/Product 36 Toxigo.jpeg",
+    gallery: ["/website images/Product 36 Toxigo.jpeg"],
+    composition: ["Nux Vomica 30C", "Berberis Q", "Taraxacum Q"],
+    presentation: "30ML drops",
+    dosage: "15 drops 3 times daily or as directed by the physician",
+    overview: "Toxigo supports natural detoxification and cleansing of the body.",
+    benefits: ["Supports detoxification", "Cleanses system", "Improves wellness", "Safe regular use"],
+  },
+
+  // --- PRODUCT 37 -------------------------------------------
+  {
+    name: "Backofit",
+    use: "Back pain relief",
+    price: "₹295",
+    oldPrice: "₹350",
+    category: "Everyday Wellness",
+    tag: "Popular",
+    image: "/website images/Product 37 Backofit.jpeg",
+    gallery: ["/website images/Product 37 Backofit.jpeg"],
+    composition: ["Rhus Tox 30C", "Hypericum 30C", "Ruta 30C"],
+    presentation: "30ML drops",
+    dosage: "15-20 drops 3 times daily or as directed by the physician",
+    overview: "Backofit provides relief from back pain and stiffness naturally.",
+    benefits: ["Relieves back pain", "Reduces stiffness", "Improves mobility", "Safe long-term use"],
+  },
+
+  // --- PRODUCT 38 -------------------------------------------
+  {
+    name: "Throatx",
+    use: "Throat health support",
+    price: "₹215",
+    oldPrice: "₹260",
+    category: "Respiratory Care",
+    tag: "Save 17%",
+    image: "/website images/Product 38 Throatx.jpeg",
+    gallery: ["/website images/Product 38 Throatx.jpeg"],
+    composition: ["Phytolacca Q", "Merc Sol 30C", "Belladonna 30C"],
+    presentation: "30ML drops",
+    dosage: "15 drops 4 times daily or as directed by the physician",
+    overview: "Throatx provides relief from throat pain and infections naturally.",
+    benefits: ["Relieves throat pain", "Reduces infections", "Soothes irritation", "Safe regular use"],
+  },
+
+  // --- PRODUCT 39 -------------------------------------------
+  {
+    name: "NervoMax",
+    use: "Nervous system support",
+    price: "₹305",
+    oldPrice: "₹365",
+    category: "Mind & Sleep",
+    tag: "Popular",
+    image: "/website images/Product 39 NervoMax.jpeg",
+    gallery: ["/website images/Product 39 NervoMax.jpeg"],
+    composition: ["Hypericum 30C", "Mag Phos 6x", "Kali Phos 3x"],
+    presentation: "30ML drops",
+    dosage: "15 drops 3 times daily or as directed by the physician",
+    overview: "NervoMax supports nervous system health and reduces nerve-related discomfort.",
+    benefits: ["Supports nerve health", "Reduces nerve pain", "Improves function", "Safe long-term use"],
+  },
+
+  // --- PRODUCT 40 -------------------------------------------
+  {
+    name: "Bresto Care",
+    use: "Respiratory wellness",
+    price: "₹325",
+    oldPrice: "₹385",
+    category: "Respiratory Care",
+    tag: "Top Rated",
+    image: "/website images/Product 40 Bresto Care.jpeg",
+    gallery: ["/website images/Product 40 Bresto Care.jpeg"],
+    composition: ["Blatta Q", "Aspidosperma Q", "Lobelia Q"],
+    presentation: "30ML drops",
+    dosage: "15-20 drops 3-4 times daily or as directed by the physician",
+    overview: "Bresto Care helps manage respiratory difficulties and breathing problems naturally.",
+    benefits: ["Eases breathing", "Reduces respiratory issues", "Improves capacity", "Safe supportive therapy"],
+  },
+
+  // --- PRODUCT 41 -------------------------------------------
+  {
+    name: "Acidox",
+    use: "Acidity relief",
+    price: "₹155",
+    oldPrice: "₹185",
+    category: "Digestive Care",
+    tag: "Save 16%",
+    image: "/website images/Product 41 Acidox.jpeg",
+    gallery: ["/website images/Product 41 Acidox.jpeg"],
+    composition: ["Natrum Phos 3x", "Robinia 3x", "Iris Ver 3x"],
+    presentation: "25g tablet pack",
+    dosage: "4 tablets 4 times daily or as directed by the physician",
+    overview: "Acidox provides fast relief from hyperacidity and heartburn naturally.",
+    benefits: ["Quick acidity relief", "Neutralizes acid", "Reduces burning", "Safe regular use"],
   },
 ];
 
@@ -642,67 +1188,67 @@ function HomePage() {
           <SectionTitle eyebrow="Find your care" title="Shop by health concern" action="View all concerns" />
           <div className="category-grid-wrapper">
             <div className="category-grid">
-              <button className="category-card">
+              <a href="#/concerns" className="category-card">
                 <div className="category-image-wrapper"><img src={immunityImg} alt="Immunity" /></div>
                 <strong>Immunity</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
+                <small>Explore care →</small>
+              </a>
+              <a href="#/concerns" className="category-card">
                 <div className="category-image-wrapper"><img src={womensHealthImg} alt="Women's Health" /></div>
                 <strong>Women's Health</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
+                <small>Explore care →</small>
+              </a>
+              <a href="#/concerns" className="category-card">
                 <div className="category-image-wrapper"><img src={skinHairImg} alt="Skin & Hair" /></div>
                 <strong>Skin & Hair</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
+                <small>Explore care →</small>
+              </a>
+              <a href="#/concerns" className="category-card">
                 <div className="category-image-wrapper"><img src={digestionImg} alt="Digestion" /></div>
                 <strong>Digestion</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
+                <small>Explore care →</small>
+              </a>
+              <a href="#/concerns" className="category-card">
                 <div className="category-image-wrapper"><img src={stressSleepImg} alt="Stress & Sleep" /></div>
                 <strong>Stress & Sleep</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
+                <small>Explore care →</small>
+              </a>
+              <a href="#/concerns" className="category-card">
                 <div className="category-image-wrapper"><img src={childrensCareImg} alt="Children's Care" /></div>
                 <strong>Children's Care</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
+                <small>Explore care →</small>
+              </a>
               {/* Duplicate for seamless loop */}
-              <button className="category-card">
+              <a href="#/concerns" className="category-card">
                 <div className="category-image-wrapper"><img src={immunityImg} alt="Immunity" /></div>
                 <strong>Immunity</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
+                <small>Explore care →</small>
+              </a>
+              <a href="#/concerns" className="category-card">
                 <div className="category-image-wrapper"><img src={womensHealthImg} alt="Women's Health" /></div>
                 <strong>Women's Health</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
+                <small>Explore care →</small>
+              </a>
+              <a href="#/concerns" className="category-card">
                 <div className="category-image-wrapper"><img src={skinHairImg} alt="Skin & Hair" /></div>
                 <strong>Skin & Hair</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
+                <small>Explore care →</small>
+              </a>
+              <a href="#/concerns" className="category-card">
                 <div className="category-image-wrapper"><img src={digestionImg} alt="Digestion" /></div>
                 <strong>Digestion</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
+                <small>Explore care →</small>
+              </a>
+              <a href="#/concerns" className="category-card">
                 <div className="category-image-wrapper"><img src={stressSleepImg} alt="Stress & Sleep" /></div>
                 <strong>Stress & Sleep</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
+                <small>Explore care →</small>
+              </a>
+              <a href="#/concerns" className="category-card">
                 <div className="category-image-wrapper"><img src={childrensCareImg} alt="Children's Care" /></div>
                 <strong>Children's Care</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
+                <small>Explore care →</small>
+              </a>
             </div>
           </div>
         </section>
@@ -1274,24 +1820,70 @@ function AboutPage() {
 }
 
 const healthConcerns = [
-  { name: "Seasonal immunity", category: "Immunity", copy: "Support for changing weather, recurrent seasonal discomfort, low energy, and everyday resilience.", tags: ["Seasonal care", "Low energy", "Recovery"], icon: "shield" as IconName, tone: "sage" },
-  { name: "Allergies & sinus", category: "Immunity", copy: "Personalised care for sneezing, blocked nose, dust sensitivity, and recurring sinus discomfort.", tags: ["Sneezing", "Congestion", "Sensitivity"], icon: "leaf" as IconName, tone: "blue" },
-  { name: "Stress & anxiety", category: "Mind & Sleep", copy: "Gentle, individualised support for overwhelm, restlessness, worry, and emotional balance.", tags: ["Overthinking", "Tension", "Calm"], icon: "heart" as IconName, tone: "peach" },
-  { name: "Sleep concerns", category: "Mind & Sleep", copy: "Explore care for difficulty falling asleep, interrupted rest, and waking without feeling refreshed.", tags: ["Restless nights", "Light sleep", "Fatigue"], icon: "star" as IconName, tone: "lavender" },
-  { name: "Acidity & digestion", category: "Digestion", copy: "Holistic guidance for acidity, heaviness, bloating, irregular digestion, and food-related discomfort.", tags: ["Acidity", "Bloating", "Indigestion"], icon: "leaf" as IconName, tone: "lime" },
-  { name: "Hair fall & scalp", category: "Skin & Hair", copy: "Root-cause focused care for hair fall, weak hair, dandruff, and changing scalp health.", tags: ["Hair fall", "Dandruff", "Scalp care"], icon: "leaf" as IconName, tone: "green" },
-  { name: "Acne & skin health", category: "Skin & Hair", copy: "Individualised support for breakouts, sensitivity, recurring blemishes, and clearer skin health.", tags: ["Breakouts", "Sensitivity", "Skin balance"], icon: "star" as IconName, tone: "rose" },
-  { name: "Menstrual wellness", category: "Women�s Health", copy: "Compassionate care for cycle discomfort, irregularity, mood changes, and hormonal wellbeing.", tags: ["Cycle care", "Cramps", "Hormonal health"], icon: "heart" as IconName, tone: "rose" },
-  { name: "PCOS support", category: "Women�s Health", copy: "A whole-person approach to concerns associated with PCOS, guided by qualified practitioners.", tags: ["Cycle health", "Skin", "Lifestyle"], icon: "heart" as IconName, tone: "peach" },
-  { name: "Children�s immunity", category: "Children�s Care", copy: "Gentle doctor-guided care designed around your child�s age, constitution, and recurring concerns.", tags: ["Seasonal care", "Appetite", "Growth"], icon: "shield" as IconName, tone: "blue" },
-  { name: "Joint & muscle care", category: "Pain & Mobility", copy: "Support for stiffness, everyday aches, muscle recovery, and comfortable movement.", tags: ["Stiffness", "Recovery", "Mobility"], icon: "user" as IconName, tone: "sage" },
-  { name: "Everyday vitality", category: "General Wellness", copy: "Build a sustainable wellness routine for energy, resilience, recovery, and overall balance.", tags: ["Energy", "Balance", "Routine"], icon: "leaf" as IconName, tone: "lime" },
+  // Immunity & Infection
+  { name: "Immunity support", category: "Immunity", copy: "Natural support to strengthen your body's defense mechanisms and protect against seasonal infections.", tags: ["Immunity", "Protection", "Wellness"], icon: "shield" as IconName, tone: "sage" },
+  { name: "Allergies & sinus", category: "Immunity", copy: "Personalised care for sneezing, blocked nose, dust sensitivity, and recurring sinus discomfort.", tags: ["Sneezing", "Allerx", "Sineox"], icon: "leaf" as IconName, tone: "blue" },
+  { name: "Infection prevention", category: "Immunity", copy: "Support for the body's natural immune defenses to reduce susceptibility to infections.", tags: ["Infection", "Defense", "Recovery"], icon: "shield" as IconName, tone: "sage" },
+  
+  // Thyroid & Hormonal
+  { name: "Thyroid health", category: "Women's Health", copy: "Natural support for thyroid function, metabolism regulation, and hormonal balance.", tags: ["Thyrodx", "Metabolism", "Energy"], icon: "heart" as IconName, tone: "rose" },
+  { name: "Menstrual wellness", category: "Women's Health", copy: "Compassionate care for cycle discomfort, irregularity, hormonal balance, and reproductive health.", tags: ["Mensofit", "Cycle care", "Hormonal"], icon: "heart" as IconName, tone: "peach" },
+  { name: "Ovarian health", category: "Women's Health", copy: "Natural support for ovarian health, cyst management, and reproductive wellness.", tags: ["Ovary Cyst", "Reproductive", "Wellness"], icon: "heart" as IconName, tone: "rose" },
+  { name: "Leucorrhea care", category: "Women's Health", copy: "Gentle support for women's intimate health and discharge management.", tags: ["Leucor D", "Women's health", "Care"], icon: "heart" as IconName, tone: "peach" },
+  
+  // Digestive Health
+  { name: "Acidity & heartburn", category: "Digestive Care", copy: "Fast relief from hyperacidity, heartburn, and burning sensations with natural remedies.", tags: ["Acidox", "Acidity", "Relief"], icon: "leaf" as IconName, tone: "lime" },
+  { name: "Gas & bloating", category: "Digestive Care", copy: "Natural relief from gas, bloating, indigestion, and digestive discomfort.", tags: ["Gas Go", "Bloating", "Comfort"], icon: "leaf" as IconName, tone: "lime" },
+  { name: "Liver health", category: "Digestive Care", copy: "Support for liver detoxification, improved digestion, and overall liver wellness.", tags: ["Liver Fit", "Detox", "Digestion"], icon: "leaf" as IconName, tone: "green" },
+  { name: "Gallbladder care", category: "Digestive Care", copy: "Natural support for gallbladder health and related digestive discomfort.", tags: ["Gall Bladder", "Digestion", "Support"], icon: "leaf" as IconName, tone: "lime" },
+  
+  // Skin & Hair
+  { name: "Hair fall & growth", category: "Skin & Hair", copy: "Root-cause focused care for hair fall, weak hair, and promoting healthy hair growth.", tags: ["Hair Care", "Hair fall", "Growth"], icon: "star" as IconName, tone: "green" },
+  { name: "Skin health & glow", category: "Skin & Hair", copy: "Natural support for clear, healthy, and radiant skin from within.", tags: ["Glow More", "Skin Care", "Radiance"], icon: "star" as IconName, tone: "rose" },
+  { name: "Wart removal", category: "Skin & Hair", copy: "Natural solution for removing warts and skin growths safely and effectively.", tags: ["WartX", "Skin growth", "Care"], icon: "star" as IconName, tone: "green" },
+  { name: "Leucoderma care", category: "Skin & Hair", copy: "Support for skin pigmentation concerns and vitiligo management.", tags: ["Leucoderma", "Pigmentation", "Skin"], icon: "star" as IconName, tone: "rose" },
+  
+  // Respiratory Care
+  { name: "Respiratory wellness", category: "Respiratory Care", copy: "Support for breathing comfort, respiratory function, and managing breathing difficulties.", tags: ["Ashamax", "Bresto Care", "Breathing"], icon: "leaf" as IconName, tone: "blue" },
+  { name: "Cold & cough", category: "Respiratory Care", copy: "Fast relief from cough, cold, throat irritation, and congestion.", tags: ["Cold Care", "Cough", "Relief"], icon: "leaf" as IconName, tone: "blue" },
+  { name: "Throat health", category: "Respiratory Care", copy: "Natural relief from throat pain, infections, and irritation.", tags: ["Throatx", "Throat pain", "Care"], icon: "leaf" as IconName, tone: "blue" },
+  
+  // Mind & Sleep
+  { name: "Stress & anxiety", category: "Mind & Sleep", copy: "Natural support for stress management, nervous system health, and emotional balance.", tags: ["NervoMax", "Stress", "Calm"], icon: "heart" as IconName, tone: "lavender" },
+  { name: "Migraine & headache", category: "Mind & Sleep", copy: "Effective relief from migraine, severe headaches, and associated symptoms.", tags: ["Migrain", "Headache", "Relief"], icon: "star" as IconName, tone: "lavender" },
+  
+  // Urinary & Kidney
+  { name: "Urinary tract health", category: "Everyday Wellness", copy: "Natural support for urinary tract wellness, UTI management, and comfort.", tags: ["UTI", "UT Fibro", "Care"], icon: "shield" as IconName, tone: "sage" },
+  { name: "Kidney stone care", category: "Everyday Wellness", copy: "Help dissolve kidney stones naturally and prevent formation.", tags: ["Stone R", "Kidney", "Prevention"], icon: "shield" as IconName, tone: "sage" },
+  
+  // Pain & Mobility
+  { name: "Joint pain & arthritis", category: "Pain & Mobility", copy: "Natural relief from joint pain, stiffness, inflammation, and improved mobility.", tags: ["Jointos", "Rheumatic P", "Mobility"], icon: "user" as IconName, tone: "sage" },
+  { name: "Sciatica & nerve pain", category: "Pain & Mobility", copy: "Relief from sciatic nerve pain, leg discomfort, and radiating pain.", tags: ["Sciatica", "Nerve pain", "Relief"], icon: "user" as IconName, tone: "sage" },
+  { name: "Back pain relief", category: "Pain & Mobility", copy: "Natural support for back pain, stiffness, and improved mobility.", tags: ["Backofit", "Back pain", "Comfort"], icon: "user" as IconName, tone: "sage" },
+  { name: "Neck & cervical care", category: "Pain & Mobility", copy: "Relief from cervical pain, neck stiffness, and spine health.", tags: ["Cervo Go", "Neck pain", "Care"], icon: "user" as IconName, tone: "sage" },
+  
+  // Cardiovascular & Metabolic
+  { name: "Heart health", category: "Everyday Wellness", copy: "Support for cardiovascular wellness, heart function, and circulation.", tags: ["Heart Care", "Cardiovascular", "Health"], icon: "heart" as IconName, tone: "rose" },
+  { name: "Blood pressure", category: "Everyday Wellness", copy: "Natural support for maintaining healthy blood pressure levels.", tags: ["BP Care", "Blood pressure", "Balance"], icon: "shield" as IconName, tone: "sage" },
+  { name: "Cholesterol management", category: "Everyday Wellness", copy: "Support for healthy cholesterol levels and cardiovascular wellness.", tags: ["Cholesto Tonic", "Cholesterol", "Heart"], icon: "shield" as IconName, tone: "sage" },
+  { name: "Diabetes support", category: "Everyday Wellness", copy: "Natural support for blood sugar management and metabolic health.", tags: ["Diabolox", "Blood sugar", "Support"], icon: "shield" as IconName, tone: "lime" },
+  { name: "Weight management", category: "Everyday Wellness", copy: "Natural support for healthy weight management and metabolism.", tags: ["Fat Off", "Weight", "Metabolism"], icon: "leaf" as IconName, tone: "lime" },
+  
+  // Energy & Vitality
+  { name: "Energy & vitality", category: "Everyday Wellness", copy: "Natural boost for energy, stamina, and overall vitality.", tags: ["Power ON", "Energy", "Stamina"], icon: "star" as IconName, tone: "lime" },
+  { name: "Detoxification", category: "Everyday Wellness", copy: "Support for natural body detoxification and cleansing.", tags: ["Toxigo", "Detox", "Cleanse"], icon: "leaf" as IconName, tone: "green" },
+  
+  // Children's Care
+  { name: "Children's growth", category: "Children's Care", copy: "Support for healthy physical growth and development in children.", tags: ["Height Up", "Growth", "Children"], icon: "shield" as IconName, tone: "blue" },
+  
+  // Specialized Care
+  { name: "Tumor & growth care", category: "Everyday Wellness", copy: "Natural support for managing abnormal growths with gentle homeopathic care.", tags: ["Tumor", "Growth", "Support"], icon: "shield" as IconName, tone: "sage" },
 ];
 
 function ConcernsPage() {
   const [activeCategory, setActiveCategory] = useState("All concerns");
   const [concernQuery, setConcernQuery] = useState("");
-  const concernCategories = ["All concerns", "Immunity", "Mind & Sleep", "Digestion", "Skin & Hair", "Women�s Health", "Children�s Care", "Pain & Mobility"];
+  const concernCategories = ["All concerns", "Immunity", "Women's Health", "Digestive Care", "Skin & Hair", "Respiratory Care", "Mind & Sleep", "Pain & Mobility", "Everyday Wellness", "Children's Care"];
   const visibleConcerns = healthConcerns.filter((concern) =>
     (activeCategory === "All concerns" || concern.category === activeCategory) &&
     `${concern.name} ${concern.category} ${concern.tags.join(" ")}`.toLowerCase().includes(concernQuery.toLowerCase())
@@ -1302,28 +1894,43 @@ function ConcernsPage() {
       <Header />
 
       <main>
-        <section className="concerns-hero">
-          <div className="concern-orb concern-orb-a" /><div className="concern-orb concern-orb-b" />
-          <div className="container concerns-hero-grid">
-            <div className="concerns-hero-copy">
-              <span className="hero-kicker"><Icon name="heart" size={15} /> Care that begins with understanding</span>
-              <h1>Find support for what you�re <em>feeling.</em></h1>
-              <p>Explore common health concerns and discover gentle, personalised homeopathic care designed around you�not just your symptoms.</p>
-              <div className="concerns-search"><Icon name="search" size={20} /><input value={concernQuery} onChange={(event) => setConcernQuery(event.target.value)} placeholder="Search a symptom or concern..." />{concernQuery && <button onClick={() => setConcernQuery("")}><Icon name="close" size={15} /></button>}</div>
-              <div className="popular-searches"><span>Popular:</span>{["Hair fall", "Sleep", "Acidity", "Immunity"].map((item) => <button key={item} onClick={() => setConcernQuery(item)}>{item}</button>)}</div>
-            </div>
-            <div className="concerns-hero-visual"><div className="concerns-doctor"><img src={photos.doctor} alt="Bioaradhya doctor ready to help" /></div><div className="concern-float float-one"><Icon name="shield" /><span><strong>Whole-person care</strong><small>Thoughtfully personalised</small></span></div><div className="concern-float float-two"><i /><span><strong>Doctors available</strong><small>Online consultations</small></span></div></div>
-          </div>
-          <div className="concern-trust container"><div><strong>12+</strong><span>health categories</span></div><div><strong>50+</strong><span>common concerns</span></div><div><strong>4.9/5</strong><span>care experience</span></div><div><strong>100%</strong><span>private & secure</span></div></div>
-        </section>
-
         <section className="concern-directory container">
-          <div className="directory-heading"><div><span className="eyebrow">Explore care</span><h2>What can we help you with?</h2></div><p>Every person experiences health differently. Choose a concern to understand how personalised homeopathic care may support your wellbeing.</p></div>
-          <div className="category-tabs">{concernCategories.map((category) => <button className={activeCategory === category ? "active" : ""} onClick={() => setActiveCategory(category)} key={category}>{category}</button>)}</div>
-          <div className="directory-meta"><span>{visibleConcerns.length} concerns shown</span>{(activeCategory !== "All concerns" || concernQuery) && <button onClick={() => { setActiveCategory("All concerns"); setConcernQuery(""); }}>Clear filters <Icon name="close" size={12} /></button>}</div>
-          {visibleConcerns.length ? <div className="concerns-grid">{visibleConcerns.map((concern, index) => <article className={`concern-card tone-${concern.tone}`} key={concern.name}>
-            <div className="concern-card-top"><span><Icon name={concern.icon} size={23} /></span><small>{String(index + 1).padStart(2, "0")}</small></div><em>{concern.category}</em><h3>{concern.name}</h3><p>{concern.copy}</p><div className="concern-tags">{concern.tags.map((tag) => <span key={tag}>{tag}</span>)}</div><a href="#/shop">Explore care options <Icon name="arrow" size={16} /></a>
-          </article>)}</div> : <div className="concerns-empty"><Icon name="search" size={28} /><h3>We couldn�t find that concern.</h3><p>Try another term or speak with our care team for personal guidance.</p><Button onClick={() => { setConcernQuery(""); setActiveCategory("All concerns"); }}>View all concerns</Button></div>}
+          <div className="directory-heading"><div><span className="eyebrow">Find your care</span><h2>Shop by health concern</h2></div><p>Every person experiences health differently. Choose a concern to understand how personalised homeopathic care may support your wellbeing.</p></div>
+          
+          <div className="category-grid-wrapper">
+            <div className="category-grid">
+              <button className="category-card">
+                <div className="category-image-wrapper"><img src={immunityImg} alt="Immunity" /></div>
+                <strong>Immunity</strong>
+                <small>Explore care <Icon name="arrow" size={12} /></small>
+              </button>
+              <button className="category-card">
+                <div className="category-image-wrapper"><img src={womensHealthImg} alt="Women's Health" /></div>
+                <strong>Women's Health</strong>
+                <small>Explore care <Icon name="arrow" size={12} /></small>
+              </button>
+              <button className="category-card">
+                <div className="category-image-wrapper"><img src={skinHairImg} alt="Skin & Hair" /></div>
+                <strong>Skin & Hair</strong>
+                <small>Explore care <Icon name="arrow" size={12} /></small>
+              </button>
+              <button className="category-card">
+                <div className="category-image-wrapper"><img src={digestionImg} alt="Digestion" /></div>
+                <strong>Digestion</strong>
+                <small>Explore care <Icon name="arrow" size={12} /></small>
+              </button>
+              <button className="category-card">
+                <div className="category-image-wrapper"><img src={stressSleepImg} alt="Stress & Sleep" /></div>
+                <strong>Stress & Sleep</strong>
+                <small>Explore care <Icon name="arrow" size={12} /></small>
+              </button>
+              <button className="category-card">
+                <div className="category-image-wrapper"><img src={childrensCareImg} alt="Children's Care" /></div>
+                <strong>Children's Care</strong>
+                <small>Explore care <Icon name="arrow" size={12} /></small>
+              </button>
+            </div>
+          </div>
         </section>
 
         <section className="care-pathway"><div className="container">
@@ -1451,16 +2058,6 @@ function ShopPage() {
       <Header showSearch={true} query={shopQuery} setQuery={setShopQuery} />
 
       <main>
-        <section className="shop-hero">
-          <div className="shop-orb" />
-          <div className="container shop-hero-grid">
-            <div><span className="hero-kicker"><Icon name="leaf" size={15} /> The Bioaradhya collection</span><h1>Wellness, chosen with <em>care.</em></h1><p>Explore authentic homeopathic remedies and thoughtfully curated wellness support for you and your family.</p><div className="shop-hero-points"><span><Icon name="shield" /> Verified sourcing</span><span><Icon name="user" /> Expert guidance</span><span><Icon name="truck" /> Pan-India delivery</span></div></div>
-            <div className="shop-hero-art"><div className="shop-bottle bottle-one"><img src={products[0].image} alt="" /></div><div className="shop-bottle bottle-two"><img src={products[4].image} alt="" /></div><div className="shop-bottle bottle-three"><img src={products[7].image} alt="" /></div><span>CURATED<br />WELLNESS</span></div>
-          </div>
-        </section>
-
-        <section className="shop-benefits"><div className="container"><div><Icon name="shield" /><span><strong>Authenticity assured</strong><small>Verified products only</small></span></div><div><Icon name="leaf" /><span><strong>Thoughtfully curated</strong><small>Quality-led selection</small></span></div><div><Icon name="user" /><span><strong>Doctor guidance</strong><small>Help choosing care</small></span></div><div><Icon name="truck" /><span><strong>Careful delivery</strong><small>Securely packed</small></span></div></div></section>
-
         <section className="shop-catalogue container">
           <div className="shop-heading"><div><span className="eyebrow">Explore our collection</span><h2>All Products</h2></div><p>Every product in our collection is selected for quality, authenticity, and its place in a considered wellness journey.</p></div>
           <div className="shop-mobile-search"><Icon name="search" /><input value={shopQuery} onChange={(event) => setShopQuery(event.target.value)} placeholder="Search all products..." /></div>

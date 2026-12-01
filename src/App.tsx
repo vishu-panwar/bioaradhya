@@ -1898,7 +1898,7 @@ function ConcernsPage() {
         <section className="concern-directory container">
           <div className="directory-heading"><div><span className="eyebrow">Find your care</span><h2>Shop by health concern</h2></div><p>Every person experiences health differently. Choose a concern to understand how personalised homeopathic care may support your wellbeing.</p></div>
           
-          <div className="category-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '20px', marginTop: '32px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '20px', marginTop: '32px' }}>
             <button className="category-card">
               <div className="category-image-wrapper"><img src={immunityImg} alt="Immunity" /></div>
               <strong>Immunity</strong>
@@ -1927,6 +1927,51 @@ function ConcernsPage() {
             <button className="category-card">
               <div className="category-image-wrapper"><img src={childrensCareImg} alt="Children's Care" /></div>
               <strong>Children's Care</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={immunityImg} alt="Respiratory Care" /></div>
+              <strong>Respiratory Care</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={digestionImg} alt="Pain & Mobility" /></div>
+              <strong>Pain & Mobility</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={skinHairImg} alt="Everyday Wellness" /></div>
+              <strong>Everyday Wellness</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={immunityImg} alt="Cardiovascular" /></div>
+              <strong>Heart & Circulation</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={digestionImg} alt="Urinary Health" /></div>
+              <strong>Urinary Health</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={stressSleepImg} alt="Mental Wellness" /></div>
+              <strong>Mental Wellness</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={womensHealthImg} alt="Hormonal Balance" /></div>
+              <strong>Hormonal Balance</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={childrensCareImg} alt="Growth & Development" /></div>
+              <strong>Growth & Development</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={skinHairImg} alt="Detox & Cleanse" /></div>
+              <strong>Detox & Cleanse</strong>
               <small>Explore care <Icon name="arrow" size={12} /></small>
             </button>
           </div>

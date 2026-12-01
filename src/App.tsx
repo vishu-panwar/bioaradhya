@@ -960,14 +960,14 @@ function Footer() {
   );
 }
 
-function SectionTitle({ title, eyebrow, action }: { title: string; eyebrow?: string; action?: string }) {
+function SectionTitle({ title, eyebrow, action }: { title: string; eyebrow?: string; action?: string | ReactNode }) {
   return (
     <div className="section-heading">
       <div>
         {eyebrow && <span className="eyebrow">{eyebrow}</span>}
         <h2>{title}</h2>
       </div>
-      {action && <button className="text-link">{action} <Icon name="arrow" size={15} /></button>}
+      {action && (typeof action === 'string' ? <a href="#/shop" className="text-link">{action} <Icon name="arrow" size={15} /></a> : action)}
     </div>
   );
 }
@@ -1255,7 +1255,7 @@ function HomePage() {
 
         <section className="section soft-section" id="shop">
           <div className="container">
-            <SectionTitle eyebrow="Loved by our community" title={query ? `Results for �${query}�` : "Top Selling Products"} action="View all products" />
+            <SectionTitle eyebrow="Loved by our community" title={query ? `Results for "${query}"` : "Top Selling Products"} action={<a href="#/shop">View all products</a>} />
             {filteredProducts.length ? (
               <div className="product-grid">{filteredProducts.slice(0, 4).map((product) => <ProductCard key={product.name} product={product} />)}</div>
             ) : <div className="empty-state">No remedies found. Try another search.</div>}
@@ -1274,15 +1274,15 @@ function HomePage() {
         </section>
 
         <section className="section container">
-          <SectionTitle eyebrow="Freshly added to our shelves" title="New Arrivals" action="Explore new products" />
-          <div className="product-grid">{products.slice(4).map((product) => <ProductCard key={product.name} product={product} />)}</div>
+          <SectionTitle eyebrow="Freshly added to our shelves" title="New Arrivals" action={<a href="#/shop">Explore new products</a>} />
+          <div className="product-grid">{products.slice(4, 8).map((product) => <ProductCard key={product.name} product={product} />)}</div>
         </section>
 
         <section className="featured-products-section">
           <div className="container">
             <div className="collection-intro">
               <div><span className="eyebrow">Expertly selected</span><h2>Featured Products</h2></div>
-              <button className="text-link">Discover the edit <Icon name="arrow" size={15} /></button>
+              <a href="#/shop" className="text-link">Discover the edit <Icon name="arrow" size={15} /></a>
             </div>
             <div className="product-grid">
               {[products[0], products[2], products[5], products[7]].map((product) => <ProductCard key={`featured-${product.name}`} product={product} />)}
@@ -1331,6 +1331,7 @@ function HomePage() {
           <div className="container">
             <div className="special-heading">
               <div><span className="eyebrow">Limited-time wellness offers</span><h2>Special Products</h2></div>
+              <a href="#/shop" className="text-link">View all offers <Icon name="arrow" size={15} /></a>
             </div>
             <div className="product-grid special-product-grid">
               {[products[1], products[3], products[4], products[6]].map((product) => <ProductCard key={`special-${product.name}`} product={product} />)}

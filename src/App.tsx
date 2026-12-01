@@ -2001,7 +2001,10 @@ function ConcernsPage() {
 }
 
 function ProductDetailsPage() {
-  const requestedName = new URLSearchParams(window.location.search).get("item");
+  // Fix: Extract query params from hash URL
+  const hash = window.location.hash; // e.g., "#/product?item=Thyrodx"
+  const queryString = hash.includes('?') ? hash.split('?')[1] : '';
+  const requestedName = new URLSearchParams(queryString).get("item");
   const product = products.find((item) => item.name === requestedName) ?? products[0];
   const productIndex = products.indexOf(product);
   // All products now have full detail data in PRODUCT_CATALOG
@@ -2010,6 +2013,13 @@ function ProductDetailsPage() {
   const [activeTab, setActiveTab] = useState("Overview");
   const [openProductFaq, setOpenProductFaq] = useState(0);
   const relatedProducts = products.filter((item) => item.name !== product.name).slice(0, 4);
+  
+  // Reset active image when product changes
+  useEffect(() => {
+    setActiveImage(gallery[0]);
+    setActiveTab("Overview");
+    window.scrollTo(0, 0);
+  }, [product.name, gallery]);
   const productFaqs = [
     ["How should I use this product?", "For best results, use only as advised by a qualified homeopathy practitioner. Dosage and frequency may vary according to age, sensitivity, health history, and individual symptoms."],
     ["Can I take it with my current medicines?", "Do not stop or change prescribed medicines without speaking to your treating doctor. Share your current medication list during consultation for personalised guidance."],

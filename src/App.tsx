@@ -1898,47 +1898,45 @@ function ConcernsPage() {
         <section className="concern-directory container">
           <div className="directory-heading"><div><span className="eyebrow">Find your care</span><h2>Shop by health concern</h2></div><p>Every person experiences health differently. Choose a concern to understand how personalised homeopathic care may support your wellbeing.</p></div>
           
-          <div className="category-grid-wrapper">
-            <div className="category-grid">
-              <button className="category-card">
-                <div className="category-image-wrapper"><img src={immunityImg} alt="Immunity" /></div>
-                <strong>Immunity</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
-                <div className="category-image-wrapper"><img src={womensHealthImg} alt="Women's Health" /></div>
-                <strong>Women's Health</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
-                <div className="category-image-wrapper"><img src={skinHairImg} alt="Skin & Hair" /></div>
-                <strong>Skin & Hair</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
-                <div className="category-image-wrapper"><img src={digestionImg} alt="Digestion" /></div>
-                <strong>Digestion</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
-                <div className="category-image-wrapper"><img src={stressSleepImg} alt="Stress & Sleep" /></div>
-                <strong>Stress & Sleep</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-              <button className="category-card">
-                <div className="category-image-wrapper"><img src={childrensCareImg} alt="Children's Care" /></div>
-                <strong>Children's Care</strong>
-                <small>Explore care <Icon name="arrow" size={12} /></small>
-              </button>
-            </div>
+          <div className="category-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '20px', marginTop: '32px' }}>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={immunityImg} alt="Immunity" /></div>
+              <strong>Immunity</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={womensHealthImg} alt="Women's Health" /></div>
+              <strong>Women's Health</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={skinHairImg} alt="Skin & Hair" /></div>
+              <strong>Skin & Hair</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={digestionImg} alt="Digestion" /></div>
+              <strong>Digestion</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={stressSleepImg} alt="Stress & Sleep" /></div>
+              <strong>Stress & Sleep</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
+            <button className="category-card">
+              <div className="category-image-wrapper"><img src={childrensCareImg} alt="Children's Care" /></div>
+              <strong>Children's Care</strong>
+              <small>Explore care <Icon name="arrow" size={12} /></small>
+            </button>
           </div>
         </section>
 
         <section className="care-pathway"><div className="container">
-          <div className="pathway-heading"><span className="eyebrow">Your care, made simple</span><h2>From concern to clarity.</h2><p>No confusion and no rushed decisions�just a thoughtful path designed around you.</p></div>
+          <div className="pathway-heading"><span className="eyebrow">Your care, made simple</span><h2>From concern to clarity.</h2><p>No confusion and no rushed decisions—just a thoughtful path designed around you.</p></div>
           <div className="pathway-grid">
             {[
-              ["search", "Tell us what�s going on", "Choose your concern or share your symptoms with our care team."],
+              ["search", "Tell us what's going on", "Choose your concern or share your symptoms with our care team."],
               ["user", "Speak with a doctor", "Your practitioner listens to your history, patterns, and wellness goals."],
               ["leaf", "Receive your care plan", "Get individualised guidance and carefully selected remedies."],
               ["heart", "Feel supported", "Track progress with thoughtful follow-ups and continued guidance."],
@@ -1947,8 +1945,8 @@ function ConcernsPage() {
         </div></section>
 
         <section className="concern-feature container">
-          <div className="feature-image"><img src={photos.consult} alt="A thoughtful homeopathy consultation" /><div><span>?????</span><strong>Trusted by 10,000+ families</strong></div></div>
-          <div className="feature-copy"><span className="eyebrow">Why personalised care matters</span><h2>The same concern can feel different for everyone.</h2><p className="feature-lead">Two people may describe the same symptom, but experience it for entirely different reasons. That�s why context matters.</p><p>Homeopathic consultations consider your health history, routines, triggers, sleep, stress, and individual patterns�allowing care to reflect your whole experience.</p><ul><li><Icon name="check" /> Time to explain your complete experience</li><li><Icon name="check" /> Guidance from qualified practitioners</li><li><Icon name="check" /> Care plans that evolve with your progress</li></ul><a className="btn btn-primary" href="/#consult">Book a consultation <Icon name="arrow" /></a></div>
+          <div className="feature-image"><img src="/cheerful-leafy-medicine-bottle-mascot.png" alt="Bioaradhya mascot" /><div><span>⭐⭐⭐⭐⭐</span><strong>Trusted by 10,000+ families</strong></div></div>
+          <div className="feature-copy"><span className="eyebrow">Why personalised care matters</span><h2>The same concern can feel different for everyone.</h2><p className="feature-lead">Two people may describe the same symptom, but experience it for entirely different reasons. That's why context matters.</p><p>Homeopathic consultations consider your health history, routines, triggers, sleep, stress, and individual patterns—allowing care to reflect your whole experience.</p><ul><li><Icon name="check" /> Time to explain your complete experience</li><li><Icon name="check" /> Guidance from qualified practitioners</li><li><Icon name="check" /> Care plans that evolve with your progress</li></ul><a className="btn btn-primary" href="/#consult">Book a consultation <Icon name="arrow" /></a></div>
         </section>
       </main>
 

@@ -1898,7 +1898,7 @@ function ConcernsPage() {
         <section className="concern-directory container">
           <div className="directory-heading"><div><span className="eyebrow">Find your care</span><h2>Shop by health concern</h2></div><p>Every person experiences health differently. Choose a concern to understand how personalised homeopathic care may support your wellbeing.</p></div>
           
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '20px', marginTop: '32px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: '20px', marginTop: '32px' }}>
             <button className="category-card">
               <div className="category-image-wrapper"><img src={immunityImg} alt="Immunity" /></div>
               <strong>Immunity</strong>

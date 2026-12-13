@@ -1,4 +1,4 @@
-import { FormEvent, ReactNode, useEffect, useMemo, useState, memo, useCallback } from "react";
+﻿import { FormEvent, ReactNode, useEffect, useMemo, useState, memo, useCallback } from "react";
 import emailjs from '@emailjs/browser';
 
 // Images from public folder - these paths work in both dev and production
@@ -118,8 +118,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Thyrodx",
     use: "Thyroid health support",
-    price: "₹345",
-    oldPrice: "₹410",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Women's Health",
     tag: "Bestseller",
     image: "/new images/Product 1 Thyrodx.png",
@@ -145,8 +145,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Mensofit Tonic",
     use: "Women's wellness support",
-    price: "₹295",
-    oldPrice: "₹350",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Women's Health",
     tag: "Popular",
     image: "/new images/Product 2 Mensofit Tonic.png",
@@ -172,8 +172,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Cholesto Tonic",
     use: "Cholesterol management",
-    price: "₹365",
-    oldPrice: "₹435",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Save 16%",
     image: "/new images/Product 3 Cholesto Tonic.png",
@@ -199,8 +199,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "UTI",
     use: "Urinary tract health",
-    price: "₹285",
-    oldPrice: "₹340",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Popular",
     image: "/new images/Product 4 UTI.png",
@@ -226,8 +226,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Cholesterol",
     use: "Lipid profile management",
-    price: "₹355",
-    oldPrice: "₹420",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Save 15%",
     image: "/new images/Product 5 Cholesterol.png",
@@ -253,8 +253,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Ashamax",
     use: "Respiratory wellness",
-    price: "₹285",
-    oldPrice: "₹340",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Respiratory Care",
     tag: "Top rated",
     image: "/new images/Product 6 Ashamax.png",
@@ -282,8 +282,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Allerx",
     use: "Natural allergy relief",
-    price: "₹235",
-    oldPrice: "₹280",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Immunity",
     tag: "Popular",
     image: "/new images/Product 7 Allerx.png",
@@ -309,8 +309,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Infection",
     use: "Immune defense support",
-    price: "₹245",
-    oldPrice: "₹290",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Immunity",
     tag: "Bestseller",
     image: "/new images/Product 8 Infection.png",
@@ -336,8 +336,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Hair Care",
     use: "Nourishment and growth",
-    price: "₹325",
-    oldPrice: "₹385",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Skin & Hair",
     tag: "Top Rated",
     image: "/new images/Product 9 Hair Care.png",
@@ -353,8 +353,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "UT Fibro",
     use: "Urinary tract wellness",
-    price: "₹315",
-    oldPrice: "₹375",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Save 16%",
     image: "/new images/Product 10 UT Fibro.png",
@@ -370,8 +370,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Jointos",
     use: "Joint health and mobility",
-    price: "₹285",
-    oldPrice: "₹340",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Popular",
     image: "/new images/Product 11 Jointos.png",
@@ -387,8 +387,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Immunity",
     use: "Natural defense booster",
-    price: "₹245",
-    oldPrice: "₹290",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Immunity",
     tag: "Bestseller",
     image: "/new images/Product 12 Immunity.png",
@@ -404,8 +404,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "WartX",
     use: "Wart removal support",
-    price: "₹225",
-    oldPrice: "₹270",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Skin & Hair",
     tag: "Save 17%",
     image: "/new images/Product 13 WartX.png",
@@ -421,8 +421,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Sciatica",
     use: "Nerve pain relief",
-    price: "₹295",
-    oldPrice: "₹350",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Popular",
     image: "/new images/Product 14 Sciatica.png",
@@ -438,8 +438,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Glow More",
     use: "Radiant healthy skin",
-    price: "₹285",
-    oldPrice: "₹340",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Skin & Hair",
     tag: "Top Rated",
     image: "/new images/Product 15 Glow More.png",
@@ -455,8 +455,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Stone R",
     use: "Kidney stone care",
-    price: "₹315",
-    oldPrice: "₹375",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Save 16%",
     image: "/new images/Product 16 Stone R.png",
@@ -472,8 +472,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Liver Fit",
     use: "Liver health support",
-    price: "₹295",
-    oldPrice: "₹350",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Digestive Care",
     tag: "Popular",
     image: "/new images/Product 17 Liver Fit.png",
@@ -489,8 +489,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Sineox",
     use: "Sinus congestion relief",
-    price: "₹225",
-    oldPrice: "₹270",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Respiratory Care",
     tag: "Save 17%",
     image: "/new images/Product 18 Sineox.png",
@@ -506,8 +506,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Ovary Cyst",
     use: "Ovarian health support",
-    price: "₹335",
-    oldPrice: "₹395",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Women's Health",
     tag: "Popular",
     image: "/new images/Product 19 Ovary Cyst.png",
@@ -523,8 +523,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Skin Care",
     use: "Healthy radiant skin",
-    price: "₹275",
-    oldPrice: "₹330",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Skin & Hair",
     tag: "Bestseller",
     image: "/new images/Product 20 Skin Care.png",
@@ -540,8 +540,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Rheumatic P",
     use: "Arthritis pain relief",
-    price: "₹305",
-    oldPrice: "₹365",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Top Rated",
     image: "/new images/Product 21 Rheumatic P.png",
@@ -557,8 +557,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Fat Off",
     use: "Weight management support",
-    price: "₹355",
-    oldPrice: "₹420",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Popular",
     image: "/new images/Product 22 Fat Off.png",
@@ -574,8 +574,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Leucor D",
     use: "Women's wellness support",
-    price: "₹285",
-    oldPrice: "₹340",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Women's Health",
     tag: "Save 16%",
     image: "/new images/Product 23 Leucor D.png",
@@ -591,8 +591,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Tumor",
     use: "Growth management support",
-    price: "₹395",
-    oldPrice: "₹470",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "New Launch",
     image: "/new images/Product 24 Tumor.png",
@@ -608,8 +608,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "BP Care",
     use: "Blood pressure support",
-    price: "₹345",
-    oldPrice: "₹410",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Top Rated",
     image: "/new images/Product 25 BP Care.png",
@@ -625,8 +625,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Power ON",
     use: "Energy and vitality boost",
-    price: "₹325",
-    oldPrice: "₹385",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Bestseller",
     image: "/new images/Product 26 Power ON.png",
@@ -642,8 +642,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Leucoderma",
     use: "Skin pigmentation support",
-    price: "₹365",
-    oldPrice: "₹435",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Skin & Hair",
     tag: "Popular",
     image: "/new images/Product 27 Leucoderma.png",
@@ -659,8 +659,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Heart Care",
     use: "Cardiovascular wellness",
-    price: "₹375",
-    oldPrice: "₹445",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Top Rated",
     image: "/new images/Product 28 Heart Care.png",
@@ -676,8 +676,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Cervo Go",
     use: "Neck and spine care",
-    price: "₹295",
-    oldPrice: "₹350",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Popular",
     image: "/new images/Product 29 Cervo Go.png",
@@ -693,8 +693,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Gas Go",
     use: "Digestive comfort",
-    price: "₹195",
-    oldPrice: "₹235",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Digestive Care",
     tag: "Save 17%",
     image: "/new images/Product 30 Gas Go.png",
@@ -710,8 +710,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Migrain",
     use: "Headache relief",
-    price: "₹265",
-    oldPrice: "₹315",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Mind & Sleep",
     tag: "Popular",
     image: "/new images/Product 31 Migrain.png",
@@ -727,8 +727,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Gall Bladder",
     use: "Gallbladder health support",
-    price: "₹305",
-    oldPrice: "₹365",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Digestive Care",
     tag: "Save 16%",
     image: "/new images/Product 32 Gall Bladder.png",
@@ -744,8 +744,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Cold Care",
     use: "Cold and flu relief",
-    price: "₹195",
-    oldPrice: "₹235",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Respiratory Care",
     tag: "Save 17%",
     image: "/new images/Product 33 Cold Care.png",
@@ -761,8 +761,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Diabolox",
     use: "Blood sugar management",
-    price: "₹365",
-    oldPrice: "₹435",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "New Launch",
     image: "/new images/Product 34 Diabolox.png",
@@ -778,8 +778,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Height Up",
     use: "Growth support for children",
-    price: "₹275",
-    oldPrice: "₹330",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Children's Care",
     tag: "Popular",
     image: "/new images/Product 35 Height Up.png",
@@ -795,8 +795,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Toxigo",
     use: "Natural detoxification",
-    price: "₹285",
-    oldPrice: "₹340",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Save 16%",
     image: "/new images/Product 36 Toxigo.png",
@@ -812,8 +812,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Backofit",
     use: "Back pain relief",
-    price: "₹295",
-    oldPrice: "₹350",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Everyday Wellness",
     tag: "Popular",
     image: "/new images/Product 37 Backofit.png",
@@ -829,8 +829,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Throatx",
     use: "Throat health support",
-    price: "₹215",
-    oldPrice: "₹260",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Respiratory Care",
     tag: "Save 17%",
     image: "/new images/Product 38 Throatx.png",
@@ -846,8 +846,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "NervoMax",
     use: "Nervous system support",
-    price: "₹305",
-    oldPrice: "₹365",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Mind & Sleep",
     tag: "Popular",
     image: "/new images/Product 39 NervoMax.png",
@@ -863,8 +863,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Bresto Care",
     use: "Respiratory wellness",
-    price: "₹325",
-    oldPrice: "₹385",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Respiratory Care",
     tag: "Top Rated",
     image: "/new images/Product 40 Bresto Care.png",
@@ -880,8 +880,8 @@ const PRODUCT_CATALOG: ProductData[] = [
   {
     name: "Acidox",
     use: "Acidity relief",
-    price: "₹155",
-    oldPrice: "₹185",
+    price: "₹189",
+    oldPrice: "₹189",
     category: "Digestive Care",
     tag: "Save 16%",
     image: "/new images/Product 41 Acidox.png",
@@ -1085,15 +1085,14 @@ function InstagramFeed() {
   );
 }
 
-function ProductCard({ product }: { product: typeof products[number] }) {
+function ProductCard({ product, onDetailsClick }: { product: typeof products[number]; onDetailsClick: (product: typeof products[number]) => void }) {
   return (
     <article className="product-card">
-      <span className="product-tag">{product.tag}</span>
       <div className="product-image-wrap"><img src={product.image} alt={product.name} /></div>
       <h3>{product.name}</h3>
       <p>{product.use}</p>
-      <div className="price-row"><strong>{product.price}</strong><del>{product.oldPrice}</del></div>
-      <Button onClick={() => { window.location.href = productUrl(product.name); }}>View details <Icon name="arrow" size={15} /></Button>
+      <div className="price-row"><strong>{product.price}</strong></div>
+      <button className="btn btn-primary" style={{ width: '100%', minHeight: '38px' }} onClick={() => onDetailsClick(product)}>Details</button>
     </article>
   );
 }
@@ -1258,9 +1257,12 @@ function HomePage() {
 
         <section className="section soft-section" id="shop">
           <div className="container">
-            <SectionTitle eyebrow="Loved by our community" title={query ? `Results for "${query}"` : "Top Selling Products"} action={<a href="#/shop">View all products</a>} />
+            <SectionTitle eyebrow="Loved by our community" title={query ? `Results for "${query}"` : "Top Selling Products"} />
             {filteredProducts.length ? (
-              <div className="product-grid">{filteredProducts.slice(0, 4).map((product) => <ProductCard key={product.name} product={product} />)}</div>
+              <div>
+                <div className="product-grid">{filteredProducts.slice(0, 4).map((product) => <ProductCard key={product.name} product={product} onDetailsClick={(p) => window.location.hash = `/product/${p.name}`} />)}</div>
+                <div style={{ display: "flex", justifyContent: "center", marginTop: "32px" }}><a href="#/shop" className="btn btn-primary">View all products <Icon name="arrow" /></a></div>
+              </div>
             ) : <div className="empty-state">No remedies found. Try another search.</div>}
           </div>
         </section>
@@ -1277,18 +1279,23 @@ function HomePage() {
         </section>
 
         <section className="section container">
-          <SectionTitle eyebrow="Freshly added to our shelves" title="New Arrivals" action={<a href="#/shop">Explore new products</a>} />
-          <div className="product-grid">{products.slice(4, 8).map((product) => <ProductCard key={product.name} product={product} />)}</div>
+          <SectionTitle eyebrow="Freshly added to our shelves" title="New Arrivals" />
+          <div>
+            <div className="product-grid">{products.slice(4, 8).map((product) => <ProductCard key={product.name} product={product} onDetailsClick={(p) => window.location.hash = `/product/${p.name}`} />)}</div>
+            <div style={{ display: "flex", justifyContent: "center", marginTop: "32px" }}><a href="#/shop" className="btn btn-primary">View all products <Icon name="arrow" /></a></div>
+          </div>
         </section>
 
         <section className="featured-products-section">
           <div className="container">
             <div className="collection-intro">
               <div><span className="eyebrow">Expertly selected</span><h2>Featured Products</h2></div>
-              <a href="#/shop" className="text-link">Discover the edit <Icon name="arrow" size={15} /></a>
             </div>
-            <div className="product-grid">
-              {[products[0], products[2], products[5], products[7]].map((product) => <ProductCard key={`featured-${product.name}`} product={product} />)}
+            <div>
+              <div className="product-grid">
+                {[products[0], products[2], products[5], products[7]].map((product) => <ProductCard key={`featured-${product.name}`} product={product} onDetailsClick={(p) => window.location.hash = `/product/${p.name}`} />)}
+              </div>
+              <div style={{ display: "flex", justifyContent: "center", marginTop: "32px" }}><a href="#/shop" className="btn btn-primary">View all products <Icon name="arrow" /></a></div>
             </div>
           </div>
         </section>
@@ -1334,10 +1341,12 @@ function HomePage() {
           <div className="container">
             <div className="special-heading">
               <div><span className="eyebrow">Limited-time wellness offers</span><h2>Special Products</h2></div>
-              <a href="#/shop" className="text-link">View all offers <Icon name="arrow" size={15} /></a>
             </div>
-            <div className="product-grid special-product-grid">
-              {[products[1], products[3], products[4], products[6]].map((product) => <ProductCard key={`special-${product.name}`} product={product} />)}
+            <div>
+              <div className="product-grid special-product-grid">
+                {[products[1], products[3], products[4], products[6]].map((product) => <ProductCard key={`special-${product.name}`} product={product} onDetailsClick={(p) => window.location.hash = `/product/${p.name}`} />)}
+              </div>
+              <div style={{ display: "flex", justifyContent: "center", marginTop: "32px" }}><a href="#/shop" className="btn btn-primary">View all products <Icon name="arrow" /></a></div>
             </div>
           </div>
         </section>
@@ -2186,3 +2195,7 @@ function App() {
 }
 
 export default App;
+
+
+
+
